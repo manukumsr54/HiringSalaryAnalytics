@@ -1,0 +1,11 @@
+Column,Missing_Count,Duplicate_Values,Data_Type,Missing_Percent
+Employee_ID,0,5,str,0.0
+Employee_Name,4,3,str,0.8
+Gender,0,496,str,0.0
+Department,5,491,str,1.0
+Job_Title,0,476,str,0.0
+Salary,8,7,float64,1.6
+Hire_Date,0,30,str,0.0
+Employment_Status,0,497,str,0.0
+Experience_Years,0,474,int64,0.0
+Location,0,493,str,0.0

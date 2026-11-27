@@ -1,0 +1,471 @@
+employee_id,employee_name,gender,department,job_title,salary,hire_date,employment_status,experience_years,location,salary_band
+EMP0001,Employee 001,Female,Hr,HR Manager,876778.0,2024-02-28,Active,23,Ghaziabad,Medium
+EMP0003,Employee 003,Male,It,QA Engineer,762297.0,2021-11-14,Active,25,Bengaluru,Medium
+EMP0004,Employee 004,Male,It,QA Engineer,1013557.0,2023-10-16,Active,24,Delhi,High
+EMP0005,Employee 005,Female,Hr,Recruiter,502828.0,2022-11-18,Resigned,19,Delhi,Medium
+EMP0006,Employee 006,Prefer not to say,It,Software Engineer,1093844.0,2026-01-09,Active,20,Lucknow,High
+EMP0007,Employee 007,Male,Operations,Logistics Coordinator,445867.0,2026-05-24,Active,24,Delhi,Low
+EMP0008,Employee 008,Male,Hr,HR Executive,1097182.0,2023-10-16,Active,11,Noida,High
+EMP0009,Employee 009,Non-binary,Operations,Operations Executive,1705459.0,2023-11-30,Active,21,Pune,Premium
+EMP0010,Employee 010,Male,Hr,HR Manager,1829089.0,2024-02-29,Active,12,Delhi,Premium
+EMP0011,Employee 011,Non-binary,Marketing,Marketing Executive,780348.0,2017-09-09,Active,10,Gurugram,Medium
+EMP0012,Employee 012,Female,Sales,Sales Executive,1489462.0,2017-01-29,Active,6,Pune,High
+EMP0013,Employee 013,Prefer not to say,Data Analytics,Data Engineer,1262282.0,2025-04-21,Active,7,Pune,High
+EMP0015,Employee 015,Female,Data Analytics,Data Analyst,2105863.0,2025-09-04,Active,5,Bengaluru,Premium
+EMP0016,Employee 016,Female,Customer Support,Support Lead,1100313.0,2020-03-23,On Leave,16,Delhi,High
+EMP0017,Employee 017,Female,It,IT Manager,1911868.0,2019-09-20,Active,9,Gurugram,Premium
+EMP0018,Employee 018,Prefer not to say,Finance,Accountant,1814336.0,2017-01-31,Active,16,Bengaluru,Premium
+EMP0019,Employee 019,Female,Finance,Finance Manager,925884.0,2017-06-20,Active,19,Noida,Medium
+EMP0020,Employee 020,Non-binary,Finance,Accountant,1431159.0,2018-03-05,Resigned,0,Lucknow,High
+EMP0021,Employee 021,Prefer not to say,Operations,Operations Executive,534603.0,2022-11-02,Resigned,25,Delhi,Medium
+EMP0022,Employee 022,Female,Marketing,Marketing Executive,2141319.0,2020-07-18,Resigned,2,Pune,Premium
+EMP0023,Employee 023,Female,Data Analytics,Data Engineer,1906071.0,2025-06-30,Active,15,Lucknow,Premium
+EMP0024,Employee 024,Non-binary,Finance,Finance Manager,2129624.0,2020-02-08,Active,6,Lucknow,Premium
+EMP0025,Employee 025,Non-binary,Marketing,Content Strategist,1708629.0,2019-08-15,Active,16,Gurugram,Premium
+EMP0027,Employee 027,Female,Marketing,Marketing Executive,1784450.0,2019-10-31,Active,2,Ghaziabad,Premium
+EMP0029,Employee 029,Prefer not to say,Finance,Accountant,1945466.0,2021-08-08,Resigned,6,Ghaziabad,Premium
+EMP0030,Employee 030,Prefer not to say,Hr,Recruiter,1188308.0,2022-04-19,Active,23,Ghaziabad,High
+EMP0031,Employee 031,Female,Hr,Recruiter,1827174.0,2023-02-07,Resigned,3,Noida,Premium
+EMP0032,Employee 032,Male,Marketing,Marketing Manager,1240810.0,2025-05-02,Active,8,Gurugram,High
+EMP0033,Employee 033,Female,Marketing,Content Strategist,1994545.0,2017-03-31,Resigned,3,Ghaziabad,Premium
+EMP0034,Employee 034,Female,It,System Administrator,648779.0,2022-05-08,Active,6,Bengaluru,Medium
+EMP0035,Employee 035,Female,Customer Support,Support Associate,1094764.0,2026-11-19,On Leave,8,Bengaluru,High
+EMP0036,Employee 036,Non-binary,Data Analytics,BI Analyst,1760858.0,2018-09-18,On Leave,17,Pune,Premium
+EMP0037,Employee 037,Male,Data Analytics,Data Analyst,922241.0,2024-06-19,On Leave,18,Pune,Medium
+EMP0038,Employee 038,Non-binary,It,Software Engineer,405156.0,2020-05-10,Active,16,Noida,Low
+EMP0039,Employee 039,Female,It,System Administrator,443699.0,2020-03-26,Active,7,Gurugram,Low
+EMP0040,Employee 040,Male,Hr,HR Manager,1546797.0,2026-06-18,Active,13,Pune,Premium
+EMP0041,Employee 041,Non-binary,Operations,Operations Executive,1704517.0,2018-11-16,Active,8,Gurugram,Premium
+EMP0042,Employee 042,Non-binary,Finance,Financial Analyst,963071.0,2018-06-23,Resigned,0,Gurugram,Medium
+EMP0043,Employee 043,Female,Hr,HR Manager,747016.0,2021-03-26,Active,11,Ghaziabad,Medium
+EMP0044,Employee 044,Non-binary,Marketing,Content Strategist,630819.0,2021-12-29,Resigned,22,Delhi,Medium
+EMP0046,Employee 046,Non-binary,Finance,Financial Analyst,1568420.0,2024-07-18,Active,6,Pune,Premium
+EMP0047,Employee 047,Prefer not to say,Sales,Sales Manager,2198628.0,2017-06-02,Active,20,Gurugram,Premium
+EMP0048,Employee 048,Female,Sales,Sales Executive,999518.0,2018-04-05,Active,8,Noida,Medium
+EMP0049,Employee 049,Prefer not to say,Data Analytics,Data Engineer,320278.0,2025-08-26,Active,22,Noida,Low
+EMP0051,Employee 051,Non-binary,It,System Administrator,1730397.0,2024-02-09,Active,11,Bengaluru,Premium
+EMP0052,Employee 052,Male,Customer Support,Support Associate,2113209.0,2025-01-31,On Leave,25,Noida,Premium
+EMP0053,Employee 053,Female,Customer Support,Support Associate,1844687.0,2023-03-08,Active,13,Bengaluru,Premium
+EMP0054,Employee 054,Non-binary,Marketing,Marketing Executive,1951244.0,2019-01-16,Active,1,Bengaluru,Premium
+EMP0055,Employee 055,Male,Data Analytics,Data Analyst,2012506.0,2021-09-29,Active,25,Bengaluru,Premium
+EMP0056,Employee 056,Male,Marketing,Marketing Executive,1684189.0,2024-09-27,Active,8,Bengaluru,Premium
+EMP0057,Employee 057,Non-binary,Hr,Recruiter,1645284.0,2021-03-12,Active,17,Delhi,Premium
+EMP0058,Employee 058,Female,It,IT Manager,674483.0,2020-05-24,On Leave,8,Ghaziabad,Medium
+EMP0059,Employee 059,Prefer not to say,Hr,Recruiter,1827869.0,2018-02-01,Active,19,Lucknow,Premium
+EMP0061,Employee 061,Non-binary,Marketing,Content Strategist,446745.0,2019-06-17,Resigned,19,Delhi,Low
+EMP0062,Employee 062,Non-binary,Hr,HR Manager,948616.0,2019-06-06,Active,12,Pune,Medium
+EMP0063,Employee 063,Male,Sales,Sales Executive,1181739.0,2019-06-14,Resigned,21,Pune,High
+EMP0064,Employee 064,Non-binary,Finance,Financial Analyst,1449107.0,2017-07-23,Active,9,Noida,High
+EMP0065,Employee 065,Non-binary,Customer Support,Support Lead,1226492.0,2021-12-12,Active,16,Gurugram,High
+EMP0066,Employee 066,Female,Finance,Financial Analyst,1380981.0,2019-06-18,Active,10,Ghaziabad,High
+EMP0067,Employee 067,Non-binary,Marketing,Marketing Executive,1991484.0,2024-09-03,Active,1,Noida,Premium
+EMP0068,Employee 068,Female,Data Analytics,BI Analyst,1169145.0,2016-12-20,Active,6,Pune,High
+EMP0069,Employee 069,Prefer not to say,Customer Support,Support Lead,811672.0,2025-04-02,Active,0,Bengaluru,Medium
+EMP0070,Employee 070,Prefer not to say,Hr,HR Executive,668861.0,2017-11-21,On Leave,16,Gurugram,Medium
+EMP0071,Employee 071,Male,It,Software Engineer,1257269.0,2025-05-30,Resigned,21,Lucknow,High
+EMP0072,Employee 072,Prefer not to say,Operations,Logistics Coordinator,2009192.0,2018-11-03,Resigned,13,Bengaluru,Premium
+EMP0073,Employee 073,Male,Data Analytics,Data Engineer,2106685.0,2021-08-01,Active,24,Noida,Premium
+EMP0074,Employee 074,Prefer not to say,Sales,Account Manager,801734.0,2023-10-30,Active,22,Delhi,Medium
+EMP0075,Employee 075,Non-binary,Marketing,Content Strategist,970479.0,2020-11-06,Active,4,Noida,Medium
+EMP0076,Employee 076,Male,Customer Support,Support Associate,434697.0,2022-04-03,Active,17,Gurugram,Low
+EMP0077,Employee 077,Female,Customer Support,Support Associate,2046699.0,2022-03-13,Active,24,Lucknow,Premium
+EMP0078,Employee 078,Prefer not to say,It,QA Engineer,312364.0,2022-12-18,Active,12,Bengaluru,Low
+EMP0080,Employee 080,Prefer not to say,Operations,Logistics Coordinator,646123.0,2017-06-25,Active,4,Lucknow,Medium
+EMP0081,Employee 081,Prefer not to say,It,Software Engineer,476050.0,2019-09-13,Active,14,Noida,Low
+EMP0082,Employee 082,Non-binary,It,QA Engineer,986508.0,2024-07-14,Active,10,Bengaluru,Medium
+EMP0083,Employee 083,Non-binary,Customer Support,Support Lead,829051.0,2017-07-18,Active,0,Pune,Medium
+EMP0084,Employee 084,Non-binary,It,System Administrator,1663450.0,2026-02-19,Active,20,Ghaziabad,Premium
+EMP0085,Employee 085,Male,It,System Administrator,2059990.0,2026-09-05,Active,7,Noida,Premium
+EMP0086,Employee 086,Female,Data Analytics,Data Engineer,757104.0,2021-09-10,Active,24,Delhi,Medium
+EMP0087,Employee 087,Female,Finance,Accountant,952295.0,2025-09-11,Active,9,Lucknow,Medium
+EMP0089,Employee 089,Non-binary,Hr,HR Manager,1559154.0,2017-11-15,Active,18,Bengaluru,Premium
+EMP0090,Employee 090,Non-binary,It,QA Engineer,1687310.0,2022-10-02,Active,20,Delhi,Premium
+EMP0091,Employee 091,Prefer not to say,It,QA Engineer,521331.0,2022-01-17,On Leave,20,Bengaluru,Medium
+EMP0092,Employee 092,Male,Data Analytics,BI Analyst,669385.0,2018-09-05,Active,20,Delhi,Medium
+EMP0093,Employee 093,Prefer not to say,Data Analytics,BI Analyst,2031690.0,2018-09-16,Active,10,Bengaluru,Premium
+EMP0094,Employee 094,Female,Marketing,Content Strategist,2148914.0,2021-11-07,Active,14,Lucknow,Premium
+EMP0095,Employee 095,Non-binary,Customer Support,Support Associate,1336635.0,2017-05-13,Active,15,Noida,High
+EMP0096,Employee 096,Non-binary,Operations,Operations Manager,886486.0,2017-01-13,Active,8,Lucknow,Medium
+EMP0097,Employee 097,Male,It,Software Engineer,806160.0,2018-10-31,Active,17,Bengaluru,Medium
+EMP0098,Employee 098,Prefer not to say,Marketing,Marketing Manager,1792841.0,2021-05-27,Active,0,Ghaziabad,Premium
+EMP0099,Employee 099,Male,Sales,Sales Manager,1750782.0,2024-03-06,Active,18,Delhi,Premium
+EMP0100,Employee 100,Non-binary,Data Analytics,BI Analyst,1864339.0,2020-09-25,Active,22,Gurugram,Premium
+EMP0101,Employee 101,Non-binary,Sales,Sales Manager,783473.0,2025-07-21,Active,10,Ghaziabad,Medium
+EMP0102,Employee 102,Male,Finance,Accountant,1848966.0,2021-06-23,Active,18,Bengaluru,Premium
+EMP0103,Employee 103,Female,Sales,Sales Executive,921273.0,2024-05-10,Active,9,Ghaziabad,Medium
+EMP0104,Employee 104,Non-binary,Finance,Accountant,414349.0,2020-09-13,Active,4,Pune,Low
+EMP0105,Employee 105,Female,Data Analytics,Data Analyst,1503899.0,2023-09-20,Active,14,Delhi,Premium
+EMP0107,Employee 107,Female,Data Analytics,Data Engineer,1620043.0,2019-03-18,Active,4,Bengaluru,Premium
+EMP0108,Employee 108,Female,Sales,Sales Executive,548410.0,2020-08-25,Active,19,Lucknow,Medium
+EMP0109,Employee 109,Prefer not to say,Marketing,Content Strategist,1228453.0,2023-07-29,Resigned,13,Delhi,High
+EMP0110,Employee 110,Female,It,System Administrator,1611800.0,2024-07-16,Active,2,Noida,Premium
+EMP0111,Employee 111,Male,Marketing,Marketing Manager,457422.0,2025-02-24,Active,14,Pune,Low
+EMP0112,Employee 112,Non-binary,Data Analytics,Data Analyst,785440.0,2023-09-04,Active,22,Bengaluru,Medium
+EMP0113,Employee 113,Female,Data Analytics,Data Engineer,789525.0,2023-12-10,Active,20,Lucknow,Medium
+EMP0114,Employee 114,Prefer not to say,Marketing,Marketing Executive,1442030.0,2024-05-21,Active,8,Bengaluru,High
+EMP0115,Employee 115,Female,Finance,Accountant,647965.0,2018-01-07,Active,23,Bengaluru,Medium
+EMP0116,Employee 116,Prefer not to say,Sales,Sales Executive,1282930.0,2019-03-09,Active,12,Delhi,High
+EMP0117,Employee 117,Prefer not to say,Data Analytics,Data Analyst,1554173.0,2026-06-17,Resigned,23,Delhi,Premium
+EMP0118,Employee 118,Female,Sales,Sales Executive,780089.0,2019-05-07,Resigned,18,Lucknow,Medium
+EMP0119,Employee 119,Non-binary,It,Software Engineer,1900355.0,2018-06-05,Active,16,Pune,Premium
+EMP0120,Employee 120,Non-binary,Data Analytics,Data Analyst,1527525.0,2022-01-07,Active,15,Ghaziabad,Premium
+EMP0121,Employee 121,Non-binary,Data Analytics,BI Analyst,998998.0,2023-04-22,Active,5,Delhi,Medium
+EMP0123,Employee 123,Female,Data Analytics,BI Analyst,829318.0,2023-04-13,Active,24,Gurugram,Medium
+EMP0124,Employee 124,Prefer not to say,It,QA Engineer,413674.0,2024-10-20,Active,19,Bengaluru,Low
+EMP0125,Employee 125,Prefer not to say,Data Analytics,Data Analyst,726892.0,2023-11-30,Active,9,Gurugram,Medium
+EMP0126,Employee 126,Female,Data Analytics,Data Analyst,1621252.0,2020-01-30,Active,22,Noida,Premium
+EMP0127,Employee 127,Female,Sales,Account Manager,1155618.0,2025-11-11,Active,3,Gurugram,High
+EMP0128,Employee 128,Male,Hr,Recruiter,1802826.0,2023-08-20,Active,8,Gurugram,Premium
+EMP0129,Employee 129,Prefer not to say,Data Analytics,Data Analyst,1257950.0,2020-09-22,Active,6,Lucknow,High
+EMP0130,Employee 130,Female,Finance,Financial Analyst,1920417.0,2018-01-18,Resigned,10,Bengaluru,Premium
+EMP0131,Employee 131,Female,Sales,Sales Manager,1822639.0,2023-07-24,Resigned,18,Pune,Premium
+EMP0132,Employee 132,Male,Data Analytics,BI Analyst,1429485.0,2021-06-23,Active,17,Bengaluru,High
+EMP0133,Employee 133,Prefer not to say,Customer Support,Support Lead,2123686.0,2024-10-16,On Leave,7,Lucknow,Premium
+EMP0134,Employee 134,Male,Customer Support,Support Lead,391535.0,2023-05-04,Active,22,Bengaluru,Low
+EMP0135,Employee 135,Prefer not to say,Customer Support,Support Associate,1338779.0,2026-06-29,Active,18,Delhi,High
+EMP0137,Employee 137,Female,Finance,Financial Analyst,1938977.0,2023-12-08,Active,22,Gurugram,Premium
+EMP0138,Employee 138,Non-binary,Hr,HR Manager,2102171.0,2020-12-03,Active,10,Pune,Premium
+EMP0139,Employee 139,Female,Data Analytics,Data Engineer,443488.0,2024-04-10,Active,9,Noida,Low
+EMP0140,Employee 140,Prefer not to say,Hr,HR Executive,1894610.0,2019-10-20,Active,3,Gurugram,Premium
+EMP0141,Employee 141,Non-binary,Finance,Accountant,396450.0,2023-04-09,Active,9,Delhi,Low
+EMP0142,Employee 142,Prefer not to say,Operations,Operations Executive,812119.0,2020-12-13,Active,21,Bengaluru,Medium
+EMP0143,Employee 143,Male,Finance,Accountant,465608.0,2020-01-27,Resigned,19,Pune,Low
+EMP0144,Employee 144,Prefer not to say,Marketing,Marketing Manager,600139.0,2024-04-20,Active,8,Gurugram,Medium
+EMP0146,Employee 146,Non-binary,Data Analytics,Data Engineer,927371.0,2019-09-28,On Leave,22,Delhi,Medium
+EMP0147,Employee 147,Non-binary,Data Analytics,Data Analyst,1106760.0,2017-05-03,Active,7,Gurugram,High
+EMP0148,Employee 148,Non-binary,Operations,Logistics Coordinator,919143.0,2026-08-30,On Leave,21,Gurugram,Medium
+EMP0149,Employee 149,Female,Sales,Account Manager,2114177.0,2019-03-20,Active,1,Lucknow,Premium
+EMP0150,Employee 150,Non-binary,Data Analytics,Data Analyst,1573107.0,2017-11-30,Active,20,Noida,Premium
+EMP0152,Employee 152,Female,Data Analytics,Data Engineer,1065169.0,2018-09-11,Active,9,Delhi,High
+EMP0154,Employee 154,Male,Sales,Sales Manager,2029499.0,2021-07-03,On Leave,9,Pune,Premium
+EMP0155,Employee 155,Female,Operations,Operations Manager,457914.0,2025-04-30,Active,7,Bengaluru,Low
+EMP0156,Employee 156,Non-binary,Customer Support,Support Associate,1958180.0,2022-06-25,Active,17,Ghaziabad,Premium
+EMP0157,Employee 157,Non-binary,Data Analytics,Data Engineer,1870791.0,2019-05-15,Active,12,Bengaluru,Premium
+EMP0159,Employee 159,Female,Marketing,Marketing Manager,2027749.0,2021-09-13,Resigned,9,Pune,Premium
+EMP0160,Employee 160,Female,Customer Support,Support Associate,395099.0,2026-06-28,Active,15,Ghaziabad,Low
+EMP0161,Employee 161,Male,Hr,HR Manager,584508.0,2022-07-20,Active,21,Pune,Medium
+EMP0162,Employee 162,Male,Customer Support,Support Lead,1673470.0,2025-10-18,Resigned,19,Gurugram,Premium
+EMP0163,Employee 163,Female,Sales,Account Manager,1077057.0,2024-06-21,Active,7,Bengaluru,High
+EMP0164,Employee 164,Female,Operations,Logistics Coordinator,1070357.0,2020-10-19,Resigned,20,Delhi,High
+EMP0165,Employee 165,Prefer not to say,It,IT Manager,698057.0,2025-07-15,Resigned,14,Ghaziabad,Medium
+EMP0166,Employee 166,Female,Marketing,Marketing Executive,1950027.0,2023-03-02,Active,4,Bengaluru,Premium
+EMP0167,Employee 167,Female,Marketing,Marketing Manager,734440.0,2020-05-01,Active,7,Delhi,Medium
+EMP0168,Employee 168,Female,Finance,Financial Analyst,2100208.0,2025-04-14,On Leave,17,Delhi,Premium
+EMP0169,Employee 169,Female,Finance,Finance Manager,2117072.0,2026-08-14,Active,11,Bengaluru,Premium
+EMP0170,Employee 170,Non-binary,Marketing,Marketing Executive,665420.0,2023-12-07,Active,23,Gurugram,Medium
+EMP0171,Employee 171,Female,Hr,Recruiter,1240101.0,2018-03-08,Active,18,Ghaziabad,High
+EMP0172,Employee 172,Male,Data Analytics,Data Engineer,390943.0,2018-10-02,Active,21,Lucknow,Low
+EMP0173,Employee 173,Prefer not to say,Sales,Account Manager,365327.0,2026-03-23,On Leave,12,Gurugram,Low
+EMP0174,Employee 174,Prefer not to say,Hr,HR Manager,1230217.0,2026-01-30,Resigned,10,Lucknow,High
+EMP0175,Employee 175,Female,Finance,Accountant,876750.0,2019-11-27,Active,17,Pune,Medium
+EMP0176,Employee 176,Prefer not to say,Operations,Logistics Coordinator,1412658.0,2023-08-08,Active,19,Gurugram,High
+EMP0177,Employee 177,Female,Hr,HR Manager,1665071.0,2017-01-23,Active,23,Bengaluru,Premium
+EMP0178,Employee 178,Prefer not to say,Marketing,Content Strategist,2162461.0,2024-05-06,Active,14,Gurugram,Premium
+EMP0179,Employee 179,Female,Customer Support,Support Lead,1194988.0,2023-05-27,Active,11,Noida,High
+EMP0180,Employee 180,Female,Data Analytics,Data Analyst,2044352.0,2025-12-13,Active,3,Pune,Premium
+EMP0181,Employee 181,Male,Operations,Logistics Coordinator,425789.0,2020-04-30,On Leave,17,Delhi,Low
+EMP0182,Employee 182,Prefer not to say,Hr,Recruiter,2132087.0,2019-06-12,Resigned,13,Bengaluru,Premium
+EMP0183,Employee 183,Non-binary,It,IT Manager,1037455.0,2025-09-29,Active,6,Noida,High
+EMP0184,Employee 184,Male,Data Analytics,Data Analyst,1034242.0,2017-06-05,Active,3,Bengaluru,High
+EMP0186,Employee 186,Non-binary,It,Software Engineer,678359.0,2023-11-04,Active,9,Delhi,Medium
+EMP0187,Employee 187,Female,Operations,Operations Executive,2124234.0,2025-04-20,Active,12,Ghaziabad,Premium
+EMP0188,Employee 188,Female,Finance,Accountant,1864709.0,2020-12-16,Active,13,Gurugram,Premium
+EMP0189,Employee 189,Male,Operations,Operations Manager,953550.0,2018-10-25,Active,18,Lucknow,Medium
+EMP0190,Employee 190,Female,Hr,HR Executive,630112.0,2018-06-12,Active,21,Ghaziabad,Medium
+EMP0191,Employee 191,Prefer not to say,Sales,Account Manager,1189223.0,2021-06-17,Active,13,Delhi,High
+EMP0192,Employee 192,Female,Marketing,Content Strategist,1201594.0,2025-08-30,Active,21,Lucknow,High
+EMP0193,Employee 193,Non-binary,Data Analytics,Data Analyst,762460.0,2022-06-23,On Leave,1,Ghaziabad,Medium
+EMP0194,Employee 194,Non-binary,Marketing,Marketing Executive,1909248.0,2025-05-14,Active,9,Delhi,Premium
+EMP0195,Employee 195,Female,Hr,Recruiter,1866602.0,2022-01-29,Active,12,Lucknow,Premium
+EMP0196,Employee 196,Non-binary,Marketing,Marketing Executive,1132718.0,2017-03-30,Active,13,Ghaziabad,High
+EMP0197,Employee 197,Female,Data Analytics,BI Analyst,1507454.0,2022-02-03,Active,22,Pune,Premium
+EMP0198,Employee 198,Non-binary,Customer Support,Support Associate,1149414.0,2026-09-03,On Leave,5,Bengaluru,High
+EMP0199,Employee 199,Non-binary,Data Analytics,Data Analyst,1215850.0,2017-06-08,Active,13,Lucknow,High
+EMP0200,Employee 200,Female,Customer Support,Support Lead,2125622.0,2023-06-06,Active,7,Delhi,Premium
+EMP0201,Employee 201,Female,Finance,Finance Manager,1627968.0,2025-08-17,Active,6,Bengaluru,Premium
+EMP0203,Employee 203,Non-binary,Finance,Accountant,663853.0,2020-02-25,Active,24,Pune,Medium
+EMP0205,Employee 205,Non-binary,Data Analytics,Data Engineer,962991.0,2025-03-19,Active,15,Gurugram,Medium
+EMP0206,Employee 206,Non-binary,Sales,Account Manager,417801.0,2022-12-17,Active,9,Gurugram,Low
+EMP0207,Employee 207,Female,Data Analytics,Data Analyst,1073298.0,2017-07-31,Active,20,Bengaluru,High
+EMP0208,Employee 208,Prefer not to say,Hr,Recruiter,1517038.0,2020-09-09,On Leave,23,Ghaziabad,Premium
+EMP0209,Employee 209,Male,Data Analytics,BI Analyst,1568789.0,2021-07-28,Active,1,Gurugram,Premium
+EMP0210,Employee 210,Non-binary,Hr,HR Manager,476851.0,2021-04-01,Active,1,Noida,Low
+EMP0211,Employee 211,Prefer not to say,Data Analytics,Data Engineer,1396282.0,2020-01-26,Active,11,Delhi,High
+EMP0212,Employee 212,Prefer not to say,Customer Support,Support Lead,1723751.0,2020-03-15,Active,20,Pune,Premium
+EMP0213,Employee 213,Female,Operations,Operations Manager,498193.0,2020-08-25,Active,9,Delhi,Low
+EMP0214,Employee 214,Non-binary,Finance,Accountant,1522093.0,2019-06-19,Active,11,Delhi,Premium
+EMP0215,Employee 215,Male,Customer Support,Support Associate,949240.0,2020-08-21,Active,25,Delhi,Medium
+EMP0216,Employee 216,Female,Finance,Finance Manager,1706048.0,2022-02-27,Active,0,Delhi,Premium
+EMP0217,Employee 217,Male,Sales,Sales Executive,1016664.0,2018-04-25,Active,7,Noida,High
+EMP0218,Employee 218,Female,Finance,Financial Analyst,2070894.0,2018-01-25,Active,24,Lucknow,Premium
+EMP0220,Employee 220,Prefer not to say,Finance,Accountant,1161632.0,2022-10-27,Active,7,Gurugram,High
+EMP0221,Employee 221,Prefer not to say,Sales,Sales Executive,1419902.0,2024-03-23,Active,25,Bengaluru,High
+EMP0222,Employee 222,Male,Data Analytics,BI Analyst,1722512.0,2020-07-05,On Leave,14,Bengaluru,Premium
+EMP0223,Employee 223,Prefer not to say,Sales,Account Manager,1406163.0,2022-03-19,On Leave,6,Bengaluru,High
+EMP0224,Employee 224,Non-binary,Finance,Accountant,1644649.0,2021-07-08,Resigned,17,Ghaziabad,Premium
+EMP0225,Employee 225,Non-binary,Hr,HR Executive,1900371.0,2025-02-09,Active,16,Noida,Premium
+EMP0226,Employee 226,Female,Customer Support,Support Associate,2012750.0,2021-11-06,Resigned,0,Gurugram,Premium
+EMP0227,Employee 227,Prefer not to say,It,IT Manager,794462.0,2022-07-30,On Leave,11,Noida,Medium
+EMP0228,Employee 228,Non-binary,It,Software Engineer,2059880.0,2018-11-22,Active,25,Noida,Premium
+EMP0229,Employee 229,Female,Finance,Financial Analyst,2040136.0,2021-08-10,Active,4,Bengaluru,Premium
+EMP0230,Employee 230,Prefer not to say,Data Analytics,Data Engineer,311012.0,2026-01-07,Active,6,Bengaluru,Low
+EMP0231,Employee 231,Prefer not to say,Finance,Accountant,1927751.0,2023-09-04,Active,3,Ghaziabad,Premium
+EMP0232,Employee 232,Prefer not to say,Marketing,Marketing Manager,1964927.0,2019-12-03,Active,3,Bengaluru,Premium
+EMP0233,Employee 233,Female,Data Analytics,Data Engineer,1380821.0,2020-06-16,Active,4,Delhi,High
+EMP0234,Employee 234,Female,Customer Support,Support Lead,804499.0,2020-07-04,Active,21,Pune,Medium
+EMP0235,Employee 235,Non-binary,Hr,HR Executive,1403226.0,2020-10-21,Active,16,Lucknow,High
+EMP0236,Employee 236,Prefer not to say,It,QA Engineer,391298.0,2019-10-12,Active,11,Delhi,Low
+EMP0237,Employee 237,Non-binary,It,Software Engineer,1023103.0,2024-03-15,Active,20,Ghaziabad,High
+EMP0238,Employee 238,Male,Operations,Operations Executive,1038824.0,2020-10-13,Active,20,Noida,High
+EMP0239,Employee 239,Prefer not to say,Data Analytics,Data Engineer,682264.0,2017-10-22,Active,22,Bengaluru,Medium
+EMP0240,Employee 240,Female,Data Analytics,BI Analyst,722766.0,2026-06-01,Active,1,Delhi,Medium
+EMP0241,Employee 241,Prefer not to say,Sales,Account Manager,1292791.0,2024-01-25,Active,20,Noida,High
+EMP0242,Employee 242,Non-binary,Sales,Sales Executive,2115710.0,2019-07-22,Active,3,Bengaluru,Premium
+EMP0243,Employee 243,Prefer not to say,Operations,Operations Manager,1858829.0,2021-12-22,Resigned,12,Delhi,Premium
+EMP0244,Employee 244,Prefer not to say,Finance,Finance Manager,1343382.0,2022-10-15,Resigned,16,Delhi,High
+EMP0245,Employee 245,Prefer not to say,Hr,HR Executive,1203048.0,2020-02-25,On Leave,5,Lucknow,High
+EMP0246,Employee 246,Non-binary,Sales,Sales Executive,467916.0,2023-03-25,Active,9,Gurugram,Low
+EMP0247,Employee 247,Male,Customer Support,Support Lead,1037247.0,2021-11-22,Active,11,Lucknow,High
+EMP0248,Employee 248,Non-binary,Customer Support,Support Associate,457372.0,2019-05-19,Active,11,Lucknow,Low
+EMP0249,Employee 249,Female,Finance,Accountant,2079788.0,2020-02-04,Active,14,Ghaziabad,Premium
+EMP0250,Employee 250,Female,Finance,Accountant,1932665.0,2019-09-03,Active,12,Lucknow,Premium
+EMP0251,Employee 060,Prefer not to say,Hr,HR Manager,698624.0,2024-01-19,Active,13,Ghaziabad,Medium
+EMP0253,Employee 253,Prefer not to say,Finance,Finance Manager,1111571.0,2020-08-10,Active,24,Delhi,High
+EMP0254,Employee 254,Male,Data Analytics,Data Engineer,898898.0,2019-02-15,Resigned,15,Noida,Medium
+EMP0255,Employee 255,Male,Hr,HR Executive,1248002.0,2024-12-20,Resigned,14,Ghaziabad,High
+EMP0256,Employee 256,Non-binary,Operations,Logistics Coordinator,436187.0,2020-09-27,Active,9,Bengaluru,Low
+EMP0257,Employee 257,Male,Finance,Financial Analyst,1366938.0,2024-05-23,Active,6,Bengaluru,High
+EMP0258,Employee 258,Male,Finance,Financial Analyst,355121.0,2022-11-10,Active,11,Gurugram,Low
+EMP0259,Employee 259,Female,Finance,Accountant,948629.0,2022-06-11,On Leave,23,Gurugram,Medium
+EMP0260,Employee 260,Prefer not to say,Customer Support,Support Associate,562829.0,2023-05-09,Active,14,Gurugram,Medium
+EMP0261,Employee 261,Male,Operations,Logistics Coordinator,1641745.0,2020-04-25,Active,4,Gurugram,Premium
+EMP0262,Employee 262,Female,It,System Administrator,937795.0,2025-01-22,Active,22,Noida,Medium
+EMP0263,Employee 263,Non-binary,Operations,Operations Executive,825557.0,2024-09-14,Active,17,Delhi,Medium
+EMP0264,Employee 264,Non-binary,Finance,Finance Manager,1418784.0,2025-11-10,Active,5,Lucknow,High
+EMP0265,Employee 265,Male,Finance,Finance Manager,1609627.0,2018-10-29,Resigned,10,Bengaluru,Premium
+EMP0266,Employee 266,Female,It,Software Engineer,395340.0,2019-09-18,Active,8,Pune,Low
+EMP0267,Employee 267,Prefer not to say,Marketing,Marketing Manager,1640061.0,2026-07-26,Active,20,Lucknow,Premium
+EMP0268,Employee 268,Non-binary,Sales,Sales Manager,813546.0,2017-11-18,Resigned,12,Delhi,Medium
+EMP0269,Employee 269,Female,Data Analytics,Data Engineer,425646.0,2025-02-18,Active,15,Gurugram,Low
+EMP0270,Employee 270,Non-binary,Marketing,Marketing Manager,601295.0,2023-05-27,Resigned,10,Pune,Medium
+EMP0271,Employee 271,Prefer not to say,Operations,Operations Executive,1895230.0,2022-10-02,Active,3,Delhi,Premium
+EMP0272,Employee 272,Prefer not to say,Marketing,Marketing Executive,860928.0,2021-11-12,Active,3,Ghaziabad,Medium
+EMP0273,Employee 273,Prefer not to say,Sales,Account Manager,1176892.0,2024-02-15,On Leave,5,Bengaluru,High
+EMP0274,Employee 274,Non-binary,Operations,Operations Executive,1900381.0,2025-02-13,Active,16,Gurugram,Premium
+EMP0275,Employee 275,Non-binary,Data Analytics,BI Analyst,348604.0,2025-11-24,Resigned,16,Gurugram,Low
+EMP0276,Employee 276,Male,Marketing,Marketing Manager,1040074.0,2026-05-12,Active,15,Lucknow,High
+EMP0278,Employee 278,Prefer not to say,Operations,Operations Manager,394880.0,2022-06-01,Active,17,Noida,Low
+EMP0279,Employee 279,Non-binary,Operations,Operations Executive,1110232.0,2021-04-02,Active,17,Delhi,High
+EMP0280,Employee 280,Male,Hr,HR Executive,1126075.0,2022-09-21,Active,10,Lucknow,High
+EMP0281,Employee 281,Male,Operations,Operations Executive,1563456.0,2021-03-13,Active,1,Ghaziabad,Premium
+EMP0283,Employee 283,Non-binary,Finance,Finance Manager,968005.0,2025-01-31,Active,19,Pune,Medium
+EMP0284,Employee 284,Non-binary,Sales,Account Manager,2037048.0,2021-03-11,Active,22,Lucknow,Premium
+EMP0285,Employee 285,Prefer not to say,Sales,Sales Executive,1072502.0,2023-03-12,Active,13,Lucknow,High
+EMP0286,Employee 286,Female,Sales,Account Manager,1295287.0,2023-12-06,On Leave,25,Bengaluru,High
+EMP0287,Employee 287,Female,Marketing,Marketing Manager,1307574.0,2024-12-29,Active,23,Lucknow,High
+EMP0288,Employee 288,Male,Customer Support,Support Associate,366208.0,2020-06-26,Resigned,3,Noida,Low
+EMP0289,Employee 289,Prefer not to say,It,IT Manager,1178245.0,2025-03-17,Active,6,Gurugram,High
+EMP0290,Employee 290,Female,Data Analytics,Data Engineer,589579.0,2021-02-02,Active,10,Pune,Medium
+EMP0291,Employee 291,Prefer not to say,Data Analytics,BI Analyst,663189.0,2021-10-02,Resigned,10,Lucknow,Medium
+EMP0292,Employee 292,Non-binary,Operations,Logistics Coordinator,1315399.0,2024-10-01,On Leave,8,Lucknow,High
+EMP0294,Employee 294,Non-binary,Data Analytics,BI Analyst,1031493.0,2020-08-15,Resigned,25,Pune,High
+EMP0295,Employee 295,Non-binary,Sales,Sales Executive,1502668.0,2019-04-27,Active,12,Bengaluru,Premium
+EMP0296,Employee 296,Male,Operations,Operations Manager,388219.0,2023-09-06,On Leave,2,Delhi,Low
+EMP0297,Employee 297,Non-binary,Data Analytics,Data Engineer,1304702.0,2024-07-04,Active,17,Delhi,High
+EMP0298,Employee 298,Male,Sales,Sales Executive,1591168.0,2018-08-07,Active,7,Ghaziabad,Premium
+EMP0299,Employee 299,Male,Marketing,Marketing Executive,510130.0,2022-04-10,Active,15,Ghaziabad,Medium
+EMP0300,Employee 300,Female,Finance,Finance Manager,631226.0,2022-05-06,Active,15,Gurugram,Medium
+EMP0301,Employee 301,Non-binary,Marketing,Content Strategist,898559.0,2019-08-31,Active,24,Ghaziabad,Medium
+EMP0302,Employee 302,Female,Marketing,Marketing Executive,1176368.0,2017-01-05,Resigned,1,Bengaluru,High
+EMP0303,Employee 303,Prefer not to say,Customer Support,Support Associate,1870773.0,2017-02-15,Resigned,1,Ghaziabad,Premium
+EMP0304,Employee 304,Female,Sales,Sales Manager,896769.0,2021-10-23,On Leave,17,Lucknow,Medium
+EMP0305,Employee 305,Male,Data Analytics,Data Engineer,1281510.0,2023-11-06,Active,3,Delhi,High
+EMP0306,Employee 306,Prefer not to say,Finance,Finance Manager,839523.0,2018-11-06,Active,23,Delhi,Medium
+EMP0307,Employee 307,Male,Sales,Sales Executive,1581264.0,2017-04-22,Active,12,Bengaluru,Premium
+EMP0308,Employee 308,Non-binary,Customer Support,Support Associate,1140608.0,2019-05-27,Active,4,Gurugram,High
+EMP0309,Employee 309,Male,Operations,Operations Executive,846906.0,2022-08-09,Active,24,Delhi,Medium
+EMP0310,Employee 310,Non-binary,Operations,Logistics Coordinator,1815994.0,2020-06-25,Active,20,Delhi,Premium
+EMP0311,Employee 311,Female,Marketing,Marketing Manager,547935.0,2021-09-08,Active,12,Pune,Medium
+EMP0312,Employee 312,Female,Sales,Account Manager,918738.0,2022-10-14,Active,7,Noida,Medium
+EMP0313,Employee 313,Male,Data Analytics,BI Analyst,1868113.0,2020-02-11,Active,22,Lucknow,Premium
+EMP0314,Employee 314,Male,Data Analytics,Data Analyst,1726780.0,2018-06-11,Active,25,Ghaziabad,Premium
+EMP0315,Employee 315,Non-binary,Data Analytics,Data Analyst,1483147.0,2025-08-25,Active,17,Lucknow,High
+EMP0316,Employee 316,Male,Marketing,Marketing Executive,988112.0,2017-04-29,Active,3,Pune,Medium
+EMP0317,Employee 317,Prefer not to say,Marketing,Marketing Executive,2185107.0,2021-03-08,Active,1,Gurugram,Premium
+EMP0318,Employee 318,Prefer not to say,Finance,Financial Analyst,1482607.0,2026-04-05,Active,21,Bengaluru,High
+EMP0319,Employee 319,Female,Sales,Sales Manager,833635.0,2017-10-01,Active,6,Lucknow,Medium
+EMP0320,Employee 320,Female,Hr,Recruiter,1022529.0,2019-01-20,Active,1,Ghaziabad,High
+EMP0321,Employee 321,Female,Data Analytics,BI Analyst,1157456.0,2024-11-20,Active,24,Pune,High
+EMP0322,Employee 322,Non-binary,Customer Support,Support Lead,1240650.0,2017-02-26,Resigned,12,Gurugram,High
+EMP0323,Employee 323,Male,Hr,HR Manager,2104151.0,2023-01-03,Active,17,Gurugram,Premium
+EMP0324,Employee 324,Male,Finance,Accountant,1885823.0,2026-08-26,On Leave,14,Pune,Premium
+EMP0325,Employee 325,Prefer not to say,Customer Support,Support Associate,819070.0,2021-09-28,Active,8,Noida,Medium
+EMP0326,Employee 326,Female,Hr,HR Manager,1179211.0,2020-01-05,Active,0,Noida,High
+EMP0327,Employee 327,Female,Marketing,Marketing Executive,1545591.0,2026-07-13,Active,21,Pune,Premium
+EMP0328,Employee 328,Male,It,Software Engineer,1143611.0,2021-12-26,Active,6,Bengaluru,High
+EMP0329,Employee 329,Male,It,IT Manager,791072.0,2017-10-04,Resigned,18,Delhi,Medium
+EMP0330,Employee 330,Male,Operations,Operations Manager,2137646.0,2025-04-20,On Leave,16,Noida,Premium
+EMP0331,Employee 331,Non-binary,Customer Support,Support Lead,427837.0,2020-08-30,Resigned,23,Noida,Low
+EMP0332,Employee 332,Prefer not to say,Customer Support,Support Associate,1022290.0,2019-09-10,Active,25,Lucknow,High
+EMP0333,Employee 333,Prefer not to say,Operations,Operations Manager,612932.0,2023-07-18,Active,24,Lucknow,Medium
+EMP0334,Employee 334,Male,Data Analytics,Data Analyst,930689.0,2017-04-16,Active,25,Gurugram,Medium
+EMP0335,Employee 335,Prefer not to say,It,QA Engineer,1468715.0,2020-12-18,Active,7,Delhi,High
+EMP0336,Employee 336,Non-binary,Marketing,Marketing Manager,465822.0,2021-11-11,Resigned,2,Lucknow,Low
+EMP0337,Employee 337,Female,Marketing,Content Strategist,1090978.0,2019-05-09,Active,1,Bengaluru,High
+EMP0338,Employee 338,Male,Hr,HR Manager,1818978.0,2019-05-18,Active,15,Noida,Premium
+EMP0340,Employee 340,Male,Data Analytics,Data Engineer,1567521.0,2019-01-06,Active,7,Lucknow,Premium
+EMP0341,Employee 341,Non-binary,Operations,Operations Manager,1277798.0,2020-12-03,Active,9,Delhi,High
+EMP0342,Employee 342,Prefer not to say,Operations,Operations Manager,506796.0,2017-11-26,On Leave,15,Bengaluru,Medium
+EMP0343,Employee 343,Male,Operations,Operations Manager,956245.0,2022-04-07,Active,7,Pune,Medium
+EMP0344,Employee 344,Female,Finance,Financial Analyst,1460378.0,2020-05-10,Active,13,Delhi,High
+EMP0345,Employee 345,Male,Finance,Financial Analyst,782384.0,2022-08-25,Active,7,Gurugram,Medium
+EMP0346,Employee 346,Non-binary,Operations,Operations Manager,1817410.0,2019-09-17,Active,14,Noida,Premium
+EMP0347,Employee 347,Male,Operations,Operations Executive,1810606.0,2020-10-11,Active,17,Pune,Premium
+EMP0348,Employee 348,Female,It,Software Engineer,2015461.0,2019-05-31,Active,0,Gurugram,Premium
+EMP0349,Employee 349,Male,Finance,Accountant,1783042.0,2025-03-19,Active,16,Gurugram,Premium
+EMP0350,Employee 350,Female,Operations,Logistics Coordinator,1637413.0,2019-06-06,Resigned,15,Pune,Premium
+EMP0351,Employee 351,Female,Data Analytics,Data Analyst,1416130.0,2020-09-20,Active,0,Lucknow,High
+EMP0352,Employee 352,Non-binary,Sales,Sales Executive,1353223.0,2017-10-15,Active,13,Bengaluru,High
+EMP0353,Employee 353,Female,Finance,Accountant,1399715.0,2025-03-28,Active,19,Lucknow,High
+EMP0354,Employee 354,Non-binary,Sales,Sales Manager,1967102.0,2022-06-16,Active,12,Gurugram,Premium
+EMP0355,Employee 355,Male,Marketing,Content Strategist,1734539.0,2017-08-15,Resigned,20,Bengaluru,Premium
+EMP0356,Employee 356,Female,It,QA Engineer,1095374.0,2022-09-05,Active,1,Pune,High
+EMP0357,Employee 357,Male,It,Software Engineer,1348279.0,2017-06-05,Active,25,Delhi,High
+EMP0358,Employee 358,Female,Hr,HR Executive,743373.0,2017-03-04,Active,18,Gurugram,Medium
+EMP0359,Employee 359,Female,Sales,Sales Executive,1735351.0,2023-10-06,Resigned,18,Pune,Premium
+EMP0360,Employee 360,Male,It,IT Manager,332837.0,2024-08-01,Active,24,Bengaluru,Low
+EMP0361,Employee 361,Female,Customer Support,Support Lead,640682.0,2020-08-01,Active,12,Pune,Medium
+EMP0362,Employee 362,Prefer not to say,Operations,Logistics Coordinator,593497.0,2018-01-16,On Leave,23,Ghaziabad,Medium
+EMP0363,Employee 363,Female,Operations,Operations Executive,1216640.0,2024-04-21,Resigned,10,Lucknow,High
+EMP0364,Employee 364,Non-binary,Customer Support,Support Associate,1629852.0,2023-11-04,Active,14,Gurugram,Premium
+EMP0365,Employee 365,Non-binary,Marketing,Marketing Manager,1087327.0,2022-01-24,Active,18,Pune,High
+EMP0366,Employee 366,Female,Customer Support,Support Lead,1973643.0,2024-02-22,Active,2,Delhi,Premium
+EMP0367,Employee 367,Prefer not to say,Finance,Finance Manager,1943937.0,2019-10-19,Active,12,Delhi,Premium
+EMP0368,Employee 368,Female,Operations,Operations Executive,310895.0,2023-06-14,Active,24,Delhi,Low
+EMP0369,Employee 369,Male,Hr,HR Executive,692989.0,2022-01-27,Active,17,Lucknow,Medium
+EMP0370,Employee 370,Female,Customer Support,Support Associate,487944.0,2022-12-09,Active,19,Lucknow,Low
+EMP0371,Employee 371,Prefer not to say,Operations,Operations Executive,912048.0,2022-04-08,Active,2,Pune,Medium
+EMP0372,Employee 372,Male,Marketing,Marketing Manager,1098452.0,2025-01-02,Active,9,Delhi,High
+EMP0373,Employee 373,Male,Data Analytics,Data Analyst,650659.0,2022-01-12,Active,9,Gurugram,Medium
+EMP0375,Employee 375,Prefer not to say,Marketing,Marketing Executive,584142.0,2023-06-29,Active,12,Delhi,Medium
+EMP0376,Employee 376,Non-binary,Customer Support,Support Lead,1001992.0,2022-01-29,Resigned,20,Lucknow,High
+EMP0377,Employee 377,Non-binary,Finance,Financial Analyst,1565025.0,2019-02-10,Active,10,Noida,Premium
+EMP0378,Employee 378,Non-binary,Customer Support,Support Lead,1841143.0,2019-02-11,Active,18,Bengaluru,Premium
+EMP0379,Employee 379,Non-binary,Marketing,Content Strategist,887832.0,2017-10-01,Active,11,Ghaziabad,Medium
+EMP0380,Employee 380,Male,Marketing,Marketing Manager,1909811.0,2020-09-26,Active,23,Gurugram,Premium
+EMP0381,Employee 381,Prefer not to say,Marketing,Content Strategist,2043324.0,2019-02-20,Active,25,Bengaluru,Premium
+EMP0382,Employee 382,Prefer not to say,Customer Support,Support Associate,1628201.0,2023-07-06,Active,21,Noida,Premium
+EMP0383,Employee 383,Prefer not to say,Customer Support,Support Associate,1241761.0,2020-03-14,Active,12,Lucknow,High
+EMP0384,Employee 384,Female,Customer Support,Support Lead,1771433.0,2017-10-18,Active,20,Ghaziabad,Premium
+EMP0385,Employee 385,Male,Hr,HR Manager,1693964.0,2022-12-04,Active,19,Ghaziabad,Premium
+EMP0386,Employee 386,Non-binary,Customer Support,Support Lead,522181.0,2026-10-15,Active,7,Lucknow,Medium
+EMP0387,Employee 387,Prefer not to say,Marketing,Content Strategist,1120267.0,2021-09-18,Active,18,Pune,High
+EMP0388,Employee 388,Non-binary,Finance,Accountant,1312444.0,2025-09-25,Active,2,Ghaziabad,High
+EMP0389,Employee 389,Non-binary,Finance,Financial Analyst,1019462.0,2021-10-19,Active,16,Gurugram,High
+EMP0390,Employee 390,Prefer not to say,Operations,Operations Executive,1218900.0,2018-10-23,Active,10,Ghaziabad,High
+EMP0391,Employee 391,Female,Sales,Account Manager,541351.0,2026-08-27,Resigned,20,Ghaziabad,Medium
+EMP0392,Employee 392,Male,Finance,Finance Manager,665854.0,2020-09-19,Active,17,Gurugram,Medium
+EMP0393,Employee 393,Male,Data Analytics,BI Analyst,1620703.0,2024-11-02,Active,21,Gurugram,Premium
+EMP0394,Employee 394,Female,Customer Support,Support Associate,1242827.0,2020-04-07,Active,0,Pune,High
+EMP0395,Employee 395,Male,Marketing,Content Strategist,1877740.0,2019-01-06,Resigned,2,Lucknow,Premium
+EMP0396,Employee 396,Male,Hr,Recruiter,983639.0,2024-09-11,Active,8,Pune,Medium
+EMP0397,Employee 397,Non-binary,Data Analytics,Data Engineer,1115035.0,2020-01-20,Active,3,Delhi,High
+EMP0398,Employee 398,Prefer not to say,Operations,Logistics Coordinator,661816.0,2017-10-12,Active,25,Delhi,Medium
+EMP0399,Employee 399,Male,Hr,Recruiter,547173.0,2024-03-25,Active,5,Delhi,Medium
+EMP0400,Employee 400,Prefer not to say,Finance,Financial Analyst,1550795.0,2025-05-12,Active,13,Noida,Premium
+EMP0401,Employee 401,Male,Data Analytics,Data Engineer,649942.0,2021-06-01,Active,5,Delhi,Medium
+EMP0403,Employee 403,Prefer not to say,Data Analytics,Data Engineer,1331223.0,2022-03-31,Active,14,Gurugram,High
+EMP0404,Employee 404,Female,Finance,Finance Manager,364719.0,2017-12-25,Active,9,Ghaziabad,Low
+EMP0405,Employee 405,Male,Sales,Account Manager,905385.0,2025-01-08,Active,18,Pune,Medium
+EMP0406,Employee 406,Female,Data Analytics,Data Engineer,539508.0,2023-11-26,Active,11,Lucknow,Medium
+EMP0407,Employee 407,Prefer not to say,It,System Administrator,1191614.0,2025-10-04,Active,20,Bengaluru,High
+EMP0408,Employee 408,Non-binary,Marketing,Marketing Executive,1243157.0,2023-12-17,Active,2,Gurugram,High
+EMP0409,Employee 409,Male,Hr,HR Executive,2000166.0,2018-08-20,Active,11,Bengaluru,Premium
+EMP0410,Employee 410,Male,Customer Support,Support Associate,1945948.0,2024-08-03,Resigned,25,Ghaziabad,Premium
+EMP0411,Employee 411,Non-binary,Operations,Logistics Coordinator,1429879.0,2025-01-07,Active,22,Delhi,High
+EMP0412,Employee 412,Non-binary,Sales,Account Manager,2187762.0,2019-04-16,Resigned,4,Bengaluru,Premium
+EMP0413,Employee 413,Female,Customer Support,Support Lead,2118330.0,2019-07-21,Active,4,Noida,Premium
+EMP0414,Employee 414,Non-binary,Finance,Accountant,1896925.0,2017-06-12,Active,15,Noida,Premium
+EMP0415,Employee 415,Prefer not to say,Sales,Sales Manager,1247895.0,2026-01-22,Active,24,Ghaziabad,High
+EMP0416,Employee 416,Non-binary,Customer Support,Support Lead,1253565.0,2021-06-07,Active,0,Bengaluru,High
+EMP0417,Employee 417,Prefer not to say,Hr,HR Manager,1692810.0,2019-02-01,Active,2,Bengaluru,Premium
+EMP0418,Employee 418,Male,Customer Support,Support Lead,2029830.0,2024-07-13,Active,10,Bengaluru,Premium
+EMP0419,Employee 419,Non-binary,Sales,Account Manager,1512014.0,2025-06-11,Active,15,Bengaluru,Premium
+EMP0420,Employee 420,Female,Operations,Operations Executive,508823.0,2019-11-20,Active,14,Ghaziabad,Medium
+EMP0421,Employee 421,Male,Hr,Recruiter,1257387.0,2026-11-25,On Leave,13,Noida,High
+EMP0422,Employee 422,Non-binary,Finance,Accountant,2133798.0,2017-01-28,Active,20,Delhi,Premium
+EMP0423,Employee 423,Female,Sales,Sales Manager,1693575.0,2019-08-19,Active,12,Pune,Premium
+EMP0424,Employee 424,Male,Sales,Sales Manager,1674652.0,2025-11-19,Active,0,Noida,Premium
+EMP0425,Employee 425,Female,Data Analytics,Data Analyst,1545036.0,2024-05-15,Active,14,Ghaziabad,Premium
+EMP0426,Employee 426,Non-binary,It,Software Engineer,2104264.0,2022-03-04,Active,15,Ghaziabad,Premium
+EMP0427,Employee 427,Prefer not to say,Marketing,Marketing Executive,1832521.0,2017-11-13,Active,10,Delhi,Premium
+EMP0428,Employee 428,Male,Sales,Sales Manager,1922064.0,2017-10-14,Active,4,Pune,Premium
+EMP0429,Employee 429,Female,Finance,Finance Manager,1481307.0,2026-10-24,Active,5,Gurugram,High
+EMP0430,Employee 430,Male,Operations,Logistics Coordinator,1869233.0,2025-03-17,Resigned,19,Pune,Premium
+EMP0432,Employee 432,Non-binary,Customer Support,Support Lead,959561.0,2018-01-13,Active,8,Pune,Medium
+EMP0434,Employee 434,Non-binary,It,System Administrator,1385798.0,2020-02-07,Active,23,Gurugram,High
+EMP0435,Employee 435,Female,Sales,Sales Executive,1337854.0,2022-07-31,Active,15,Pune,High
+EMP0436,Employee 436,Female,Hr,Recruiter,963691.0,2025-06-05,Active,18,Gurugram,Medium
+EMP0437,Employee 437,Male,Operations,Operations Manager,1915576.0,2026-02-02,Active,2,Ghaziabad,Premium
+EMP0438,Employee 438,Male,Sales,Sales Executive,426812.0,2018-01-21,Active,9,Pune,Low
+EMP0439,Employee 439,Prefer not to say,Customer Support,Support Lead,472863.0,2019-09-22,Active,19,Noida,Low
+EMP0440,Employee 440,Female,Sales,Sales Manager,465720.0,2021-03-04,Resigned,25,Noida,Low
+EMP0441,Employee 441,Prefer not to say,Operations,Logistics Coordinator,1630211.0,2018-05-07,Resigned,21,Pune,Premium
+EMP0442,Employee 442,Non-binary,Hr,HR Manager,1217474.0,2018-09-21,On Leave,7,Ghaziabad,High
+EMP0443,Employee 443,Female,Marketing,Content Strategist,543241.0,2021-10-27,Active,1,Delhi,Medium
+EMP0444,Employee 444,Female,Finance,Accountant,1784575.0,2025-05-14,Active,5,Gurugram,Premium
+EMP0445,Employee 445,Non-binary,Operations,Operations Executive,1079866.0,2025-06-26,Active,8,Pune,High
+EMP0446,Employee 446,Female,Hr,Recruiter,1992627.0,2022-02-03,Active,2,Delhi,Premium
+EMP0447,Employee 447,Prefer not to say,Hr,Recruiter,1371187.0,2022-11-13,Active,18,Noida,High
+EMP0448,Employee 448,Male,Operations,Operations Manager,1921788.0,2025-10-02,Resigned,21,Pune,Premium
+EMP0449,Employee 449,Male,Hr,HR Manager,1367083.0,2026-11-17,Active,0,Noida,High
+EMP0450,Employee 450,Prefer not to say,It,IT Manager,1103166.0,2025-03-23,Active,1,Lucknow,High
+EMP0451,Employee 451,Male,Customer Support,Support Lead,820645.0,2022-03-29,Resigned,10,Delhi,Medium
+EMP0452,Employee 452,Non-binary,Hr,HR Executive,1352856.0,2019-05-11,Resigned,5,Noida,High
+EMP0453,Employee 453,Prefer not to say,It,Software Engineer,2139183.0,2021-09-09,Resigned,24,Bengaluru,Premium
+EMP0454,Employee 454,Non-binary,Sales,Sales Executive,1459916.0,2021-10-14,Active,6,Delhi,High
+EMP0455,Employee 455,Male,Sales,Sales Manager,1072325.0,2020-04-09,On Leave,24,Bengaluru,High
+EMP0456,Employee 456,Male,Marketing,Marketing Executive,313375.0,2022-04-23,Active,17,Delhi,Low
+EMP0457,Employee 457,Non-binary,It,Software Engineer,1891589.0,2019-07-15,Active,23,Pune,Premium
+EMP0458,Employee 458,Female,Sales,Sales Executive,1411101.0,2024-03-27,Active,1,Noida,High
+EMP0459,Employee 158,Female,Operations,Logistics Coordinator,790360.0,2021-08-14,Active,17,Delhi,Medium
+EMP0460,Employee 460,Female,Data Analytics,Data Engineer,500439.0,2021-03-28,Active,12,Ghaziabad,Medium
+EMP0461,Employee 461,Prefer not to say,It,System Administrator,796546.0,2023-08-21,Active,10,Bengaluru,Medium
+EMP0462,Employee 462,Non-binary,Customer Support,Support Lead,1249502.0,2023-11-10,Active,6,Noida,High
+EMP0463,Employee 463,Male,Hr,HR Executive,644719.0,2021-11-12,Active,13,Ghaziabad,Medium
+EMP0464,Employee 464,Male,Operations,Operations Manager,946568.0,2021-09-17,Active,3,Ghaziabad,Medium
+EMP0465,Employee 465,Non-binary,Finance,Finance Manager,1761459.0,2020-02-21,Active,10,Noida,Premium
+EMP0466,Employee 466,Male,Hr,Recruiter,1130984.0,2021-02-23,Active,9,Delhi,High
+EMP0467,Employee 467,Female,Finance,Financial Analyst,2092228.0,2021-11-01,Active,17,Noida,Premium
+EMP0468,Employee 468,Prefer not to say,Hr,HR Executive,1985893.0,2018-01-02,Active,0,Ghaziabad,Premium
+EMP0469,Employee 469,Male,Marketing,Marketing Executive,2027368.0,2022-06-01,Active,20,Pune,Premium
+EMP0470,Employee 470,Non-binary,Hr,HR Executive,345718.0,2026-03-08,Active,20,Gurugram,Low
+EMP0471,Employee 471,Female,Finance,Financial Analyst,556959.0,2026-06-06,Resigned,1,Noida,Medium
+EMP0472,Employee 472,Prefer not to say,Customer Support,Support Lead,361828.0,2022-08-13,Active,5,Delhi,Low
+EMP0473,Employee 473,Male,Marketing,Content Strategist,886897.0,2021-11-27,Resigned,1,Lucknow,Medium
+EMP0475,Employee 475,Prefer not to say,Sales,Sales Executive,1179199.0,2024-09-02,Active,25,Lucknow,High
+EMP0476,Employee 476,Female,Marketing,Content Strategist,1939796.0,2018-11-28,Active,17,Bengaluru,Premium
+EMP0477,Employee 477,Non-binary,Data Analytics,Data Engineer,1353595.0,2023-04-20,Active,5,Ghaziabad,High
+EMP0478,Employee 478,Male,Operations,Operations Executive,2178554.0,2017-10-25,Active,1,Bengaluru,Premium
+EMP0479,Employee 479,Non-binary,Data Analytics,Data Engineer,788137.0,2025-02-12,Active,21,Noida,Medium
+EMP0480,Employee 480,Female,Sales,Sales Executive,1507313.0,2017-05-31,On Leave,12,Delhi,Premium
+EMP0481,Employee 481,Male,Finance,Accountant,1542603.0,2023-05-05,Resigned,22,Delhi,Premium
+EMP0482,Employee 482,Non-binary,It,System Administrator,1480924.0,2024-10-17,Resigned,25,Gurugram,High
+EMP0483,Employee 483,Male,Sales,Sales Manager,379615.0,2025-11-23,Active,19,Noida,Low
+EMP0484,Employee 484,Prefer not to say,It,Software Engineer,995696.0,2020-01-08,Active,4,Delhi,Medium
+EMP0485,Employee 485,Non-binary,Finance,Accountant,345954.0,2025-04-01,Active,4,Bengaluru,Low
+EMP0486,Employee 486,Non-binary,Hr,HR Executive,1083476.0,2019-01-03,Resigned,12,Lucknow,High
+EMP0487,Employee 487,Non-binary,Hr,Recruiter,976547.0,2025-05-18,On Leave,23,Gurugram,Medium
+EMP0488,Employee 488,Non-binary,Data Analytics,Data Analyst,1783070.0,2020-08-09,Active,19,Bengaluru,Premium
+EMP0489,Employee 489,Male,Operations,Logistics Coordinator,1535117.0,2017-10-09,Active,9,Pune,Premium
+EMP0490,Employee 490,Male,Sales,Sales Executive,1828469.0,2026-11-20,Resigned,18,Gurugram,Premium
+EMP0491,Employee 491,Male,It,IT Manager,1996191.0,2020-01-19,Active,18,Ghaziabad,Premium
+EMP0492,Employee 492,Male,Data Analytics,BI Analyst,1863098.0,2026-01-13,Active,10,Noida,Premium
+EMP0493,Employee 493,Non-binary,Hr,Recruiter,323898.0,2023-12-07,Active,22,Ghaziabad,Low
+EMP0494,Employee 494,Non-binary,Operations,Operations Executive,1810816.0,2026-11-22,Active,14,Pune,Premium
+EMP0495,Employee 495,Male,Customer Support,Support Lead,1334067.0,2017-01-07,Active,17,Gurugram,High
+EMP0496,Employee 496,Prefer not to say,Hr,HR Manager,1665182.0,2018-05-28,Active,5,Gurugram,Premium
+EMP0497,Employee 497,Female,Hr,Recruiter,342106.0,2023-05-02,Active,3,Ghaziabad,Low
+EMP0498,Employee 498,Male,Operations,Operations Manager,637441.0,2018-09-12,Active,2,Delhi,Medium
+EMP0499,Employee 499,Female,Data Analytics,BI Analyst,1670772.0,2025-01-21,Active,13,Noida,Premium
+EMP0500,Employee 500,Female,It,IT Manager,731070.0,2024-10-10,Active,17,Pune,Medium

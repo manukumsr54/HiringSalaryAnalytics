@@ -1,0 +1,471 @@
+employee_id,employee_name,department,job_title,salary,department_salary_rank
+EMP0200,Employee 200,Customer Support,Support Lead,2125622.0,1
+EMP0133,Employee 133,Customer Support,Support Lead,2123686.0,2
+EMP0413,Employee 413,Customer Support,Support Lead,2118330.0,3
+EMP0052,Employee 052,Customer Support,Support Associate,2113209.0,4
+EMP0077,Employee 077,Customer Support,Support Associate,2046699.0,5
+EMP0418,Employee 418,Customer Support,Support Lead,2029830.0,6
+EMP0226,Employee 226,Customer Support,Support Associate,2012750.0,7
+EMP0366,Employee 366,Customer Support,Support Lead,1973643.0,8
+EMP0156,Employee 156,Customer Support,Support Associate,1958180.0,9
+EMP0410,Employee 410,Customer Support,Support Associate,1945948.0,10
+EMP0303,Employee 303,Customer Support,Support Associate,1870773.0,11
+EMP0053,Employee 053,Customer Support,Support Associate,1844687.0,12
+EMP0378,Employee 378,Customer Support,Support Lead,1841143.0,13
+EMP0384,Employee 384,Customer Support,Support Lead,1771433.0,14
+EMP0212,Employee 212,Customer Support,Support Lead,1723751.0,15
+EMP0162,Employee 162,Customer Support,Support Lead,1673470.0,16
+EMP0364,Employee 364,Customer Support,Support Associate,1629852.0,17
+EMP0382,Employee 382,Customer Support,Support Associate,1628201.0,18
+EMP0135,Employee 135,Customer Support,Support Associate,1338779.0,19
+EMP0095,Employee 095,Customer Support,Support Associate,1336635.0,20
+EMP0495,Employee 495,Customer Support,Support Lead,1334067.0,21
+EMP0416,Employee 416,Customer Support,Support Lead,1253565.0,22
+EMP0462,Employee 462,Customer Support,Support Lead,1249502.0,23
+EMP0394,Employee 394,Customer Support,Support Associate,1242827.0,24
+EMP0383,Employee 383,Customer Support,Support Associate,1241761.0,25
+EMP0322,Employee 322,Customer Support,Support Lead,1240650.0,26
+EMP0065,Employee 065,Customer Support,Support Lead,1226492.0,27
+EMP0179,Employee 179,Customer Support,Support Lead,1194988.0,28
+EMP0198,Employee 198,Customer Support,Support Associate,1149414.0,29
+EMP0308,Employee 308,Customer Support,Support Associate,1140608.0,30
+EMP0016,Employee 016,Customer Support,Support Lead,1100313.0,31
+EMP0035,Employee 035,Customer Support,Support Associate,1094764.0,32
+EMP0247,Employee 247,Customer Support,Support Lead,1037247.0,33
+EMP0332,Employee 332,Customer Support,Support Associate,1022290.0,34
+EMP0376,Employee 376,Customer Support,Support Lead,1001992.0,35
+EMP0432,Employee 432,Customer Support,Support Lead,959561.0,36
+EMP0215,Employee 215,Customer Support,Support Associate,949240.0,37
+EMP0083,Employee 083,Customer Support,Support Lead,829051.0,38
+EMP0451,Employee 451,Customer Support,Support Lead,820645.0,39
+EMP0325,Employee 325,Customer Support,Support Associate,819070.0,40
+EMP0069,Employee 069,Customer Support,Support Lead,811672.0,41
+EMP0234,Employee 234,Customer Support,Support Lead,804499.0,42
+EMP0361,Employee 361,Customer Support,Support Lead,640682.0,43
+EMP0260,Employee 260,Customer Support,Support Associate,562829.0,44
+EMP0386,Employee 386,Customer Support,Support Lead,522181.0,45
+EMP0370,Employee 370,Customer Support,Support Associate,487944.0,46
+EMP0439,Employee 439,Customer Support,Support Lead,472863.0,47
+EMP0248,Employee 248,Customer Support,Support Associate,457372.0,48
+EMP0076,Employee 076,Customer Support,Support Associate,434697.0,49
+EMP0331,Employee 331,Customer Support,Support Lead,427837.0,50
+EMP0160,Employee 160,Customer Support,Support Associate,395099.0,51
+EMP0134,Employee 134,Customer Support,Support Lead,391535.0,52
+EMP0288,Employee 288,Customer Support,Support Associate,366208.0,53
+EMP0472,Employee 472,Customer Support,Support Lead,361828.0,54
+EMP0073,Employee 073,Data Analytics,Data Engineer,2106685.0,1
+EMP0015,Employee 015,Data Analytics,Data Analyst,2105863.0,2
+EMP0180,Employee 180,Data Analytics,Data Analyst,2044352.0,3
+EMP0093,Employee 093,Data Analytics,BI Analyst,2031690.0,4
+EMP0055,Employee 055,Data Analytics,Data Analyst,2012506.0,5
+EMP0023,Employee 023,Data Analytics,Data Engineer,1906071.0,6
+EMP0157,Employee 157,Data Analytics,Data Engineer,1870791.0,7
+EMP0313,Employee 313,Data Analytics,BI Analyst,1868113.0,8
+EMP0100,Employee 100,Data Analytics,BI Analyst,1864339.0,9
+EMP0492,Employee 492,Data Analytics,BI Analyst,1863098.0,10
+EMP0488,Employee 488,Data Analytics,Data Analyst,1783070.0,11
+EMP0036,Employee 036,Data Analytics,BI Analyst,1760858.0,12
+EMP0314,Employee 314,Data Analytics,Data Analyst,1726780.0,13
+EMP0222,Employee 222,Data Analytics,BI Analyst,1722512.0,14
+EMP0499,Employee 499,Data Analytics,BI Analyst,1670772.0,15
+EMP0126,Employee 126,Data Analytics,Data Analyst,1621252.0,16
+EMP0393,Employee 393,Data Analytics,BI Analyst,1620703.0,17
+EMP0107,Employee 107,Data Analytics,Data Engineer,1620043.0,18
+EMP0150,Employee 150,Data Analytics,Data Analyst,1573107.0,19
+EMP0209,Employee 209,Data Analytics,BI Analyst,1568789.0,20
+EMP0340,Employee 340,Data Analytics,Data Engineer,1567521.0,21
+EMP0117,Employee 117,Data Analytics,Data Analyst,1554173.0,22
+EMP0425,Employee 425,Data Analytics,Data Analyst,1545036.0,23
+EMP0120,Employee 120,Data Analytics,Data Analyst,1527525.0,24
+EMP0197,Employee 197,Data Analytics,BI Analyst,1507454.0,25
+EMP0105,Employee 105,Data Analytics,Data Analyst,1503899.0,26
+EMP0315,Employee 315,Data Analytics,Data Analyst,1483147.0,27
+EMP0132,Employee 132,Data Analytics,BI Analyst,1429485.0,28
+EMP0351,Employee 351,Data Analytics,Data Analyst,1416130.0,29
+EMP0211,Employee 211,Data Analytics,Data Engineer,1396282.0,30
+EMP0233,Employee 233,Data Analytics,Data Engineer,1380821.0,31
+EMP0477,Employee 477,Data Analytics,Data Engineer,1353595.0,32
+EMP0403,Employee 403,Data Analytics,Data Engineer,1331223.0,33
+EMP0297,Employee 297,Data Analytics,Data Engineer,1304702.0,34
+EMP0305,Employee 305,Data Analytics,Data Engineer,1281510.0,35
+EMP0013,Employee 013,Data Analytics,Data Engineer,1262282.0,36
+EMP0129,Employee 129,Data Analytics,Data Analyst,1257950.0,37
+EMP0199,Employee 199,Data Analytics,Data Analyst,1215850.0,38
+EMP0068,Employee 068,Data Analytics,BI Analyst,1169145.0,39
+EMP0321,Employee 321,Data Analytics,BI Analyst,1157456.0,40
+EMP0397,Employee 397,Data Analytics,Data Engineer,1115035.0,41
+EMP0147,Employee 147,Data Analytics,Data Analyst,1106760.0,42
+EMP0207,Employee 207,Data Analytics,Data Analyst,1073298.0,43
+EMP0152,Employee 152,Data Analytics,Data Engineer,1065169.0,44
+EMP0184,Employee 184,Data Analytics,Data Analyst,1034242.0,45
+EMP0294,Employee 294,Data Analytics,BI Analyst,1031493.0,46
+EMP0121,Employee 121,Data Analytics,BI Analyst,998998.0,47
+EMP0205,Employee 205,Data Analytics,Data Engineer,962991.0,48
+EMP0334,Employee 334,Data Analytics,Data Analyst,930689.0,49
+EMP0146,Employee 146,Data Analytics,Data Engineer,927371.0,50
+EMP0037,Employee 037,Data Analytics,Data Analyst,922241.0,51
+EMP0254,Employee 254,Data Analytics,Data Engineer,898898.0,52
+EMP0123,Employee 123,Data Analytics,BI Analyst,829318.0,53
+EMP0113,Employee 113,Data Analytics,Data Engineer,789525.0,54
+EMP0479,Employee 479,Data Analytics,Data Engineer,788137.0,55
+EMP0112,Employee 112,Data Analytics,Data Analyst,785440.0,56
+EMP0193,Employee 193,Data Analytics,Data Analyst,762460.0,57
+EMP0086,Employee 086,Data Analytics,Data Engineer,757104.0,58
+EMP0125,Employee 125,Data Analytics,Data Analyst,726892.0,59
+EMP0240,Employee 240,Data Analytics,BI Analyst,722766.0,60
+EMP0239,Employee 239,Data Analytics,Data Engineer,682264.0,61
+EMP0092,Employee 092,Data Analytics,BI Analyst,669385.0,62
+EMP0291,Employee 291,Data Analytics,BI Analyst,663189.0,63
+EMP0373,Employee 373,Data Analytics,Data Analyst,650659.0,64
+EMP0401,Employee 401,Data Analytics,Data Engineer,649942.0,65
+EMP0290,Employee 290,Data Analytics,Data Engineer,589579.0,66
+EMP0406,Employee 406,Data Analytics,Data Engineer,539508.0,67
+EMP0460,Employee 460,Data Analytics,Data Engineer,500439.0,68
+EMP0139,Employee 139,Data Analytics,Data Engineer,443488.0,69
+EMP0269,Employee 269,Data Analytics,Data Engineer,425646.0,70
+EMP0172,Employee 172,Data Analytics,Data Engineer,390943.0,71
+EMP0275,Employee 275,Data Analytics,BI Analyst,348604.0,72
+EMP0049,Employee 049,Data Analytics,Data Engineer,320278.0,73
+EMP0230,Employee 230,Data Analytics,Data Engineer,311012.0,74
+EMP0422,Employee 422,Finance,Accountant,2133798.0,1
+EMP0024,Employee 024,Finance,Finance Manager,2129624.0,2
+EMP0169,Employee 169,Finance,Finance Manager,2117072.0,3
+EMP0168,Employee 168,Finance,Financial Analyst,2100208.0,4
+EMP0467,Employee 467,Finance,Financial Analyst,2092228.0,5
+EMP0249,Employee 249,Finance,Accountant,2079788.0,6
+EMP0218,Employee 218,Finance,Financial Analyst,2070894.0,7
+EMP0229,Employee 229,Finance,Financial Analyst,2040136.0,8
+EMP0029,Employee 029,Finance,Accountant,1945466.0,9
+EMP0367,Employee 367,Finance,Finance Manager,1943937.0,10
+EMP0137,Employee 137,Finance,Financial Analyst,1938977.0,11
+EMP0250,Employee 250,Finance,Accountant,1932665.0,12
+EMP0231,Employee 231,Finance,Accountant,1927751.0,13
+EMP0130,Employee 130,Finance,Financial Analyst,1920417.0,14
+EMP0414,Employee 414,Finance,Accountant,1896925.0,15
+EMP0324,Employee 324,Finance,Accountant,1885823.0,16
+EMP0188,Employee 188,Finance,Accountant,1864709.0,17
+EMP0102,Employee 102,Finance,Accountant,1848966.0,18
+EMP0018,Employee 018,Finance,Accountant,1814336.0,19
+EMP0444,Employee 444,Finance,Accountant,1784575.0,20
+EMP0349,Employee 349,Finance,Accountant,1783042.0,21
+EMP0465,Employee 465,Finance,Finance Manager,1761459.0,22
+EMP0216,Employee 216,Finance,Finance Manager,1706048.0,23
+EMP0224,Employee 224,Finance,Accountant,1644649.0,24
+EMP0201,Employee 201,Finance,Finance Manager,1627968.0,25
+EMP0265,Employee 265,Finance,Finance Manager,1609627.0,26
+EMP0046,Employee 046,Finance,Financial Analyst,1568420.0,27
+EMP0377,Employee 377,Finance,Financial Analyst,1565025.0,28
+EMP0400,Employee 400,Finance,Financial Analyst,1550795.0,29
+EMP0481,Employee 481,Finance,Accountant,1542603.0,30
+EMP0214,Employee 214,Finance,Accountant,1522093.0,31
+EMP0318,Employee 318,Finance,Financial Analyst,1482607.0,32
+EMP0429,Employee 429,Finance,Finance Manager,1481307.0,33
+EMP0344,Employee 344,Finance,Financial Analyst,1460378.0,34
+EMP0064,Employee 064,Finance,Financial Analyst,1449107.0,35
+EMP0020,Employee 020,Finance,Accountant,1431159.0,36
+EMP0264,Employee 264,Finance,Finance Manager,1418784.0,37
+EMP0353,Employee 353,Finance,Accountant,1399715.0,38
+EMP0066,Employee 066,Finance,Financial Analyst,1380981.0,39
+EMP0257,Employee 257,Finance,Financial Analyst,1366938.0,40
+EMP0244,Employee 244,Finance,Finance Manager,1343382.0,41
+EMP0388,Employee 388,Finance,Accountant,1312444.0,42
+EMP0220,Employee 220,Finance,Accountant,1161632.0,43
+EMP0253,Employee 253,Finance,Finance Manager,1111571.0,44
+EMP0389,Employee 389,Finance,Financial Analyst,1019462.0,45
+EMP0283,Employee 283,Finance,Finance Manager,968005.0,46
+EMP0042,Employee 042,Finance,Financial Analyst,963071.0,47
+EMP0087,Employee 087,Finance,Accountant,952295.0,48
+EMP0259,Employee 259,Finance,Accountant,948629.0,49
+EMP0019,Employee 019,Finance,Finance Manager,925884.0,50
+EMP0175,Employee 175,Finance,Accountant,876750.0,51
+EMP0306,Employee 306,Finance,Finance Manager,839523.0,52
+EMP0345,Employee 345,Finance,Financial Analyst,782384.0,53
+EMP0392,Employee 392,Finance,Finance Manager,665854.0,54
+EMP0203,Employee 203,Finance,Accountant,663853.0,55
+EMP0115,Employee 115,Finance,Accountant,647965.0,56
+EMP0300,Employee 300,Finance,Finance Manager,631226.0,57
+EMP0471,Employee 471,Finance,Financial Analyst,556959.0,58
+EMP0143,Employee 143,Finance,Accountant,465608.0,59
+EMP0104,Employee 104,Finance,Accountant,414349.0,60
+EMP0141,Employee 141,Finance,Accountant,396450.0,61
+EMP0404,Employee 404,Finance,Finance Manager,364719.0,62
+EMP0258,Employee 258,Finance,Financial Analyst,355121.0,63
+EMP0485,Employee 485,Finance,Accountant,345954.0,64
+EMP0182,Employee 182,Hr,Recruiter,2132087.0,1
+EMP0323,Employee 323,Hr,HR Manager,2104151.0,2
+EMP0138,Employee 138,Hr,HR Manager,2102171.0,3
+EMP0409,Employee 409,Hr,HR Executive,2000166.0,4
+EMP0446,Employee 446,Hr,Recruiter,1992627.0,5
+EMP0468,Employee 468,Hr,HR Executive,1985893.0,6
+EMP0225,Employee 225,Hr,HR Executive,1900371.0,7
+EMP0140,Employee 140,Hr,HR Executive,1894610.0,8
+EMP0195,Employee 195,Hr,Recruiter,1866602.0,9
+EMP0010,Employee 010,Hr,HR Manager,1829089.0,10
+EMP0059,Employee 059,Hr,Recruiter,1827869.0,11
+EMP0031,Employee 031,Hr,Recruiter,1827174.0,12
+EMP0338,Employee 338,Hr,HR Manager,1818978.0,13
+EMP0128,Employee 128,Hr,Recruiter,1802826.0,14
+EMP0385,Employee 385,Hr,HR Manager,1693964.0,15
+EMP0417,Employee 417,Hr,HR Manager,1692810.0,16
+EMP0496,Employee 496,Hr,HR Manager,1665182.0,17
+EMP0177,Employee 177,Hr,HR Manager,1665071.0,18
+EMP0057,Employee 057,Hr,Recruiter,1645284.0,19
+EMP0089,Employee 089,Hr,HR Manager,1559154.0,20
+EMP0040,Employee 040,Hr,HR Manager,1546797.0,21
+EMP0208,Employee 208,Hr,Recruiter,1517038.0,22
+EMP0235,Employee 235,Hr,HR Executive,1403226.0,23
+EMP0447,Employee 447,Hr,Recruiter,1371187.0,24
+EMP0449,Employee 449,Hr,HR Manager,1367083.0,25
+EMP0452,Employee 452,Hr,HR Executive,1352856.0,26
+EMP0421,Employee 421,Hr,Recruiter,1257387.0,27
+EMP0255,Employee 255,Hr,HR Executive,1248002.0,28
+EMP0171,Employee 171,Hr,Recruiter,1240101.0,29
+EMP0174,Employee 174,Hr,HR Manager,1230217.0,30
+EMP0442,Employee 442,Hr,HR Manager,1217474.0,31
+EMP0245,Employee 245,Hr,HR Executive,1203048.0,32
+EMP0030,Employee 030,Hr,Recruiter,1188308.0,33
+EMP0326,Employee 326,Hr,HR Manager,1179211.0,34
+EMP0466,Employee 466,Hr,Recruiter,1130984.0,35
+EMP0280,Employee 280,Hr,HR Executive,1126075.0,36
+EMP0008,Employee 008,Hr,HR Executive,1097182.0,37
+EMP0486,Employee 486,Hr,HR Executive,1083476.0,38
+EMP0320,Employee 320,Hr,Recruiter,1022529.0,39
+EMP0396,Employee 396,Hr,Recruiter,983639.0,40
+EMP0487,Employee 487,Hr,Recruiter,976547.0,41
+EMP0436,Employee 436,Hr,Recruiter,963691.0,42
+EMP0062,Employee 062,Hr,HR Manager,948616.0,43
+EMP0001,Employee 001,Hr,HR Manager,876778.0,44
+EMP0043,Employee 043,Hr,HR Manager,747016.0,45
+EMP0358,Employee 358,Hr,HR Executive,743373.0,46
+EMP0251,Employee 060,Hr,HR Manager,698624.0,47
+EMP0369,Employee 369,Hr,HR Executive,692989.0,48
+EMP0070,Employee 070,Hr,HR Executive,668861.0,49
+EMP0463,Employee 463,Hr,HR Executive,644719.0,50
+EMP0190,Employee 190,Hr,HR Executive,630112.0,51
+EMP0161,Employee 161,Hr,HR Manager,584508.0,52
+EMP0399,Employee 399,Hr,Recruiter,547173.0,53
+EMP0005,Employee 005,Hr,Recruiter,502828.0,54
+EMP0210,Employee 210,Hr,HR Manager,476851.0,55
+EMP0470,Employee 470,Hr,HR Executive,345718.0,56
+EMP0497,Employee 497,Hr,Recruiter,342106.0,57
+EMP0493,Employee 493,Hr,Recruiter,323898.0,58
+EMP0453,Employee 453,It,Software Engineer,2139183.0,1
+EMP0426,Employee 426,It,Software Engineer,2104264.0,2
+EMP0085,Employee 085,It,System Administrator,2059990.0,3
+EMP0228,Employee 228,It,Software Engineer,2059880.0,4
+EMP0348,Employee 348,It,Software Engineer,2015461.0,5
+EMP0491,Employee 491,It,IT Manager,1996191.0,6
+EMP0017,Employee 017,It,IT Manager,1911868.0,7
+EMP0119,Employee 119,It,Software Engineer,1900355.0,8
+EMP0457,Employee 457,It,Software Engineer,1891589.0,9
+EMP0051,Employee 051,It,System Administrator,1730397.0,10
+EMP0090,Employee 090,It,QA Engineer,1687310.0,11
+EMP0084,Employee 084,It,System Administrator,1663450.0,12
+EMP0110,Employee 110,It,System Administrator,1611800.0,13
+EMP0482,Employee 482,It,System Administrator,1480924.0,14
+EMP0335,Employee 335,It,QA Engineer,1468715.0,15
+EMP0434,Employee 434,It,System Administrator,1385798.0,16
+EMP0357,Employee 357,It,Software Engineer,1348279.0,17
+EMP0071,Employee 071,It,Software Engineer,1257269.0,18
+EMP0407,Employee 407,It,System Administrator,1191614.0,19
+EMP0289,Employee 289,It,IT Manager,1178245.0,20
+EMP0328,Employee 328,It,Software Engineer,1143611.0,21
+EMP0450,Employee 450,It,IT Manager,1103166.0,22
+EMP0356,Employee 356,It,QA Engineer,1095374.0,23
+EMP0006,Employee 006,It,Software Engineer,1093844.0,24
+EMP0183,Employee 183,It,IT Manager,1037455.0,25
+EMP0237,Employee 237,It,Software Engineer,1023103.0,26
+EMP0004,Employee 004,It,QA Engineer,1013557.0,27
+EMP0484,Employee 484,It,Software Engineer,995696.0,28
+EMP0082,Employee 082,It,QA Engineer,986508.0,29
+EMP0262,Employee 262,It,System Administrator,937795.0,30
+EMP0097,Employee 097,It,Software Engineer,806160.0,31
+EMP0461,Employee 461,It,System Administrator,796546.0,32
+EMP0227,Employee 227,It,IT Manager,794462.0,33
+EMP0329,Employee 329,It,IT Manager,791072.0,34
+EMP0003,Employee 003,It,QA Engineer,762297.0,35
+EMP0500,Employee 500,It,IT Manager,731070.0,36
+EMP0165,Employee 165,It,IT Manager,698057.0,37
+EMP0186,Employee 186,It,Software Engineer,678359.0,38
+EMP0058,Employee 058,It,IT Manager,674483.0,39
+EMP0034,Employee 034,It,System Administrator,648779.0,40
+EMP0091,Employee 091,It,QA Engineer,521331.0,41
+EMP0081,Employee 081,It,Software Engineer,476050.0,42
+EMP0039,Employee 039,It,System Administrator,443699.0,43
+EMP0124,Employee 124,It,QA Engineer,413674.0,44
+EMP0038,Employee 038,It,Software Engineer,405156.0,45
+EMP0266,Employee 266,It,Software Engineer,395340.0,46
+EMP0236,Employee 236,It,QA Engineer,391298.0,47
+EMP0360,Employee 360,It,IT Manager,332837.0,48
+EMP0078,Employee 078,It,QA Engineer,312364.0,49
+EMP0317,Employee 317,Marketing,Marketing Executive,2185107.0,1
+EMP0178,Employee 178,Marketing,Content Strategist,2162461.0,2
+EMP0094,Employee 094,Marketing,Content Strategist,2148914.0,3
+EMP0022,Employee 022,Marketing,Marketing Executive,2141319.0,4
+EMP0381,Employee 381,Marketing,Content Strategist,2043324.0,5
+EMP0159,Employee 159,Marketing,Marketing Manager,2027749.0,6
+EMP0469,Employee 469,Marketing,Marketing Executive,2027368.0,7
+EMP0033,Employee 033,Marketing,Content Strategist,1994545.0,8
+EMP0067,Employee 067,Marketing,Marketing Executive,1991484.0,9
+EMP0232,Employee 232,Marketing,Marketing Manager,1964927.0,10
+EMP0054,Employee 054,Marketing,Marketing Executive,1951244.0,11
+EMP0166,Employee 166,Marketing,Marketing Executive,1950027.0,12
+EMP0476,Employee 476,Marketing,Content Strategist,1939796.0,13
+EMP0380,Employee 380,Marketing,Marketing Manager,1909811.0,14
+EMP0194,Employee 194,Marketing,Marketing Executive,1909248.0,15
+EMP0395,Employee 395,Marketing,Content Strategist,1877740.0,16
+EMP0427,Employee 427,Marketing,Marketing Executive,1832521.0,17
+EMP0098,Employee 098,Marketing,Marketing Manager,1792841.0,18
+EMP0027,Employee 027,Marketing,Marketing Executive,1784450.0,19
+EMP0355,Employee 355,Marketing,Content Strategist,1734539.0,20
+EMP0025,Employee 025,Marketing,Content Strategist,1708629.0,21
+EMP0056,Employee 056,Marketing,Marketing Executive,1684189.0,22
+EMP0267,Employee 267,Marketing,Marketing Manager,1640061.0,23
+EMP0327,Employee 327,Marketing,Marketing Executive,1545591.0,24
+EMP0114,Employee 114,Marketing,Marketing Executive,1442030.0,25
+EMP0287,Employee 287,Marketing,Marketing Manager,1307574.0,26
+EMP0408,Employee 408,Marketing,Marketing Executive,1243157.0,27
+EMP0032,Employee 032,Marketing,Marketing Manager,1240810.0,28
+EMP0109,Employee 109,Marketing,Content Strategist,1228453.0,29
+EMP0192,Employee 192,Marketing,Content Strategist,1201594.0,30
+EMP0302,Employee 302,Marketing,Marketing Executive,1176368.0,31
+EMP0196,Employee 196,Marketing,Marketing Executive,1132718.0,32
+EMP0387,Employee 387,Marketing,Content Strategist,1120267.0,33
+EMP0372,Employee 372,Marketing,Marketing Manager,1098452.0,34
+EMP0337,Employee 337,Marketing,Content Strategist,1090978.0,35
+EMP0365,Employee 365,Marketing,Marketing Manager,1087327.0,36
+EMP0276,Employee 276,Marketing,Marketing Manager,1040074.0,37
+EMP0316,Employee 316,Marketing,Marketing Executive,988112.0,38
+EMP0075,Employee 075,Marketing,Content Strategist,970479.0,39
+EMP0301,Employee 301,Marketing,Content Strategist,898559.0,40
+EMP0379,Employee 379,Marketing,Content Strategist,887832.0,41
+EMP0473,Employee 473,Marketing,Content Strategist,886897.0,42
+EMP0272,Employee 272,Marketing,Marketing Executive,860928.0,43
+EMP0011,Employee 011,Marketing,Marketing Executive,780348.0,44
+EMP0167,Employee 167,Marketing,Marketing Manager,734440.0,45
+EMP0170,Employee 170,Marketing,Marketing Executive,665420.0,46
+EMP0044,Employee 044,Marketing,Content Strategist,630819.0,47
+EMP0270,Employee 270,Marketing,Marketing Manager,601295.0,48
+EMP0144,Employee 144,Marketing,Marketing Manager,600139.0,49
+EMP0375,Employee 375,Marketing,Marketing Executive,584142.0,50
+EMP0311,Employee 311,Marketing,Marketing Manager,547935.0,51
+EMP0443,Employee 443,Marketing,Content Strategist,543241.0,52
+EMP0299,Employee 299,Marketing,Marketing Executive,510130.0,53
+EMP0336,Employee 336,Marketing,Marketing Manager,465822.0,54
+EMP0111,Employee 111,Marketing,Marketing Manager,457422.0,55
+EMP0061,Employee 061,Marketing,Content Strategist,446745.0,56
+EMP0456,Employee 456,Marketing,Marketing Executive,313375.0,57
+EMP0478,Employee 478,Operations,Operations Executive,2178554.0,1
+EMP0330,Employee 330,Operations,Operations Manager,2137646.0,2
+EMP0187,Employee 187,Operations,Operations Executive,2124234.0,3
+EMP0072,Employee 072,Operations,Logistics Coordinator,2009192.0,4
+EMP0448,Employee 448,Operations,Operations Manager,1921788.0,5
+EMP0437,Employee 437,Operations,Operations Manager,1915576.0,6
+EMP0274,Employee 274,Operations,Operations Executive,1900381.0,7
+EMP0271,Employee 271,Operations,Operations Executive,1895230.0,8
+EMP0430,Employee 430,Operations,Logistics Coordinator,1869233.0,9
+EMP0243,Employee 243,Operations,Operations Manager,1858829.0,10
+EMP0346,Employee 346,Operations,Operations Manager,1817410.0,11
+EMP0310,Employee 310,Operations,Logistics Coordinator,1815994.0,12
+EMP0494,Employee 494,Operations,Operations Executive,1810816.0,13
+EMP0347,Employee 347,Operations,Operations Executive,1810606.0,14
+EMP0009,Employee 009,Operations,Operations Executive,1705459.0,15
+EMP0041,Employee 041,Operations,Operations Executive,1704517.0,16
+EMP0261,Employee 261,Operations,Logistics Coordinator,1641745.0,17
+EMP0350,Employee 350,Operations,Logistics Coordinator,1637413.0,18
+EMP0441,Employee 441,Operations,Logistics Coordinator,1630211.0,19
+EMP0281,Employee 281,Operations,Operations Executive,1563456.0,20
+EMP0489,Employee 489,Operations,Logistics Coordinator,1535117.0,21
+EMP0411,Employee 411,Operations,Logistics Coordinator,1429879.0,22
+EMP0176,Employee 176,Operations,Logistics Coordinator,1412658.0,23
+EMP0292,Employee 292,Operations,Logistics Coordinator,1315399.0,24
+EMP0341,Employee 341,Operations,Operations Manager,1277798.0,25
+EMP0390,Employee 390,Operations,Operations Executive,1218900.0,26
+EMP0363,Employee 363,Operations,Operations Executive,1216640.0,27
+EMP0279,Employee 279,Operations,Operations Executive,1110232.0,28
+EMP0445,Employee 445,Operations,Operations Executive,1079866.0,29
+EMP0164,Employee 164,Operations,Logistics Coordinator,1070357.0,30
+EMP0238,Employee 238,Operations,Operations Executive,1038824.0,31
+EMP0343,Employee 343,Operations,Operations Manager,956245.0,32
+EMP0189,Employee 189,Operations,Operations Manager,953550.0,33
+EMP0464,Employee 464,Operations,Operations Manager,946568.0,34
+EMP0148,Employee 148,Operations,Logistics Coordinator,919143.0,35
+EMP0371,Employee 371,Operations,Operations Executive,912048.0,36
+EMP0096,Employee 096,Operations,Operations Manager,886486.0,37
+EMP0309,Employee 309,Operations,Operations Executive,846906.0,38
+EMP0263,Employee 263,Operations,Operations Executive,825557.0,39
+EMP0142,Employee 142,Operations,Operations Executive,812119.0,40
+EMP0459,Employee 158,Operations,Logistics Coordinator,790360.0,41
+EMP0398,Employee 398,Operations,Logistics Coordinator,661816.0,42
+EMP0080,Employee 080,Operations,Logistics Coordinator,646123.0,43
+EMP0498,Employee 498,Operations,Operations Manager,637441.0,44
+EMP0333,Employee 333,Operations,Operations Manager,612932.0,45
+EMP0362,Employee 362,Operations,Logistics Coordinator,593497.0,46
+EMP0021,Employee 021,Operations,Operations Executive,534603.0,47
+EMP0420,Employee 420,Operations,Operations Executive,508823.0,48
+EMP0342,Employee 342,Operations,Operations Manager,506796.0,49
+EMP0213,Employee 213,Operations,Operations Manager,498193.0,50
+EMP0155,Employee 155,Operations,Operations Manager,457914.0,51
+EMP0007,Employee 007,Operations,Logistics Coordinator,445867.0,52
+EMP0256,Employee 256,Operations,Logistics Coordinator,436187.0,53
+EMP0181,Employee 181,Operations,Logistics Coordinator,425789.0,54
+EMP0278,Employee 278,Operations,Operations Manager,394880.0,55
+EMP0296,Employee 296,Operations,Operations Manager,388219.0,56
+EMP0368,Employee 368,Operations,Operations Executive,310895.0,57
+EMP0047,Employee 047,Sales,Sales Manager,2198628.0,1
+EMP0412,Employee 412,Sales,Account Manager,2187762.0,2
+EMP0242,Employee 242,Sales,Sales Executive,2115710.0,3
+EMP0149,Employee 149,Sales,Account Manager,2114177.0,4
+EMP0284,Employee 284,Sales,Account Manager,2037048.0,5
+EMP0154,Employee 154,Sales,Sales Manager,2029499.0,6
+EMP0354,Employee 354,Sales,Sales Manager,1967102.0,7
+EMP0428,Employee 428,Sales,Sales Manager,1922064.0,8
+EMP0490,Employee 490,Sales,Sales Executive,1828469.0,9
+EMP0131,Employee 131,Sales,Sales Manager,1822639.0,10
+EMP0099,Employee 099,Sales,Sales Manager,1750782.0,11
+EMP0359,Employee 359,Sales,Sales Executive,1735351.0,12
+EMP0423,Employee 423,Sales,Sales Manager,1693575.0,13
+EMP0424,Employee 424,Sales,Sales Manager,1674652.0,14
+EMP0298,Employee 298,Sales,Sales Executive,1591168.0,15
+EMP0307,Employee 307,Sales,Sales Executive,1581264.0,16
+EMP0419,Employee 419,Sales,Account Manager,1512014.0,17
+EMP0480,Employee 480,Sales,Sales Executive,1507313.0,18
+EMP0295,Employee 295,Sales,Sales Executive,1502668.0,19
+EMP0012,Employee 012,Sales,Sales Executive,1489462.0,20
+EMP0454,Employee 454,Sales,Sales Executive,1459916.0,21
+EMP0221,Employee 221,Sales,Sales Executive,1419902.0,22
+EMP0458,Employee 458,Sales,Sales Executive,1411101.0,23
+EMP0223,Employee 223,Sales,Account Manager,1406163.0,24
+EMP0352,Employee 352,Sales,Sales Executive,1353223.0,25
+EMP0435,Employee 435,Sales,Sales Executive,1337854.0,26
+EMP0286,Employee 286,Sales,Account Manager,1295287.0,27
+EMP0241,Employee 241,Sales,Account Manager,1292791.0,28
+EMP0116,Employee 116,Sales,Sales Executive,1282930.0,29
+EMP0415,Employee 415,Sales,Sales Manager,1247895.0,30
+EMP0191,Employee 191,Sales,Account Manager,1189223.0,31
+EMP0063,Employee 063,Sales,Sales Executive,1181739.0,32
+EMP0475,Employee 475,Sales,Sales Executive,1179199.0,33
+EMP0273,Employee 273,Sales,Account Manager,1176892.0,34
+EMP0127,Employee 127,Sales,Account Manager,1155618.0,35
+EMP0163,Employee 163,Sales,Account Manager,1077057.0,36
+EMP0285,Employee 285,Sales,Sales Executive,1072502.0,37
+EMP0455,Employee 455,Sales,Sales Manager,1072325.0,38
+EMP0217,Employee 217,Sales,Sales Executive,1016664.0,39
+EMP0048,Employee 048,Sales,Sales Executive,999518.0,40
+EMP0103,Employee 103,Sales,Sales Executive,921273.0,41
+EMP0312,Employee 312,Sales,Account Manager,918738.0,42
+EMP0405,Employee 405,Sales,Account Manager,905385.0,43
+EMP0304,Employee 304,Sales,Sales Manager,896769.0,44
+EMP0319,Employee 319,Sales,Sales Manager,833635.0,45
+EMP0268,Employee 268,Sales,Sales Manager,813546.0,46
+EMP0074,Employee 074,Sales,Account Manager,801734.0,47
+EMP0101,Employee 101,Sales,Sales Manager,783473.0,48
+EMP0118,Employee 118,Sales,Sales Executive,780089.0,49
+EMP0108,Employee 108,Sales,Sales Executive,548410.0,50
+EMP0391,Employee 391,Sales,Account Manager,541351.0,51
+EMP0246,Employee 246,Sales,Sales Executive,467916.0,52
+EMP0440,Employee 440,Sales,Sales Manager,465720.0,53
+EMP0438,Employee 438,Sales,Sales Executive,426812.0,54
+EMP0206,Employee 206,Sales,Account Manager,417801.0,55
+EMP0483,Employee 483,Sales,Sales Manager,379615.0,56
+EMP0173,Employee 173,Sales,Account Manager,365327.0,57

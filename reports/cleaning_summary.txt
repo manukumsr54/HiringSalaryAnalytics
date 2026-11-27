@@ -1,0 +1,10 @@
+CLEANING SUMMARY
+Initial rows: 500
+Duplicate employee IDs removed: 5
+Missing names detected: 4
+Missing departments detected: 5
+Invalid salaries (<=0): 5
+Missing/invalid salary records removed: 13
+Future hire dates removed: 3
+Final cleaned rows: 470
+Cleaned CSV: C:\Second Year\HCL Training\Salary-Hiring-Analytics\dataset\cleaned\employee_data_cleaned.csv
