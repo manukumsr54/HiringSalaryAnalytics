@@ -26,7 +26,7 @@ EMP0024,Employee 024,Non-binary,Finance,Finance Manager,2129624,2020-02-08,Activ
 EMP0025,Employee 025,Non-binary,Marketing,Content Strategist,1708629,2019-08-15,Active,16,Gurugram
 EMP0026,Employee 026,Male,,HR Executive,434272,2023-02-12,Active,17,Noida
 EMP0027,Employee 027,Female,Marketing,Marketing Executive,1784450,2019-10-31,Active,2,Ghaziabad
-EMP0028,,Female,Operations,Logistics Coordinator,799131,2023-10-14,Active,6,Lucknow
+EMP0028,Employee 028,Female,Operations,Logistics Coordinator,799131,2023-10-14,Active,6,Lucknow
 EMP0029,Employee 029,Prefer not to say,Finance,Accountant,1945466,2021-08-08,Resigned,6,Ghaziabad
 EMP0030,Employee 030,Prefer not to say,HR,Recruiter,1188308,2022-04-19,Active,23,Ghaziabad
 EMP0031,Employee 031,Female,HR,Recruiter,1827174,2023-02-07,Resigned,3,Noida
